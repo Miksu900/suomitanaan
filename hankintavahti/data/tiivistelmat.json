@@ -3878,6 +3878,15 @@
 "pienyritys": "iso",
 "selko": "Turun kaupunki hankkii digitaalisen energiankulutuksen valvontajärjestelmän noin 600 rakennukselle. Järjestelmän pitää tuottaa valmiiksi tulkittua tietoa kulutusmuutoksista, ja sen on oltava liitettävissä kaupungin muihin järjestelmiin. Sopimus on voimassa 1.9.2027–31.8.2029, ja sitä voidaan jatkaa."
 },
+"200639": {
+"ala": "Ajoneuvot ja koneet",
+"kunta": "",
+"maakunta": "Uusimaa",
+"otsikko": "Umpikorikuorma-auto (KIERKE 2026), Pääkaupunkiseutu",
+"perustelu": "Kyse on yhden 18 000 kg kuorma-auton toimituksesta noin 150 000 euron arvosta, mikä vaatii käytännössä ajoneuvokauppiaan tai maahantuojan kaltaisen suuremman toimijan.",
+"pienyritys": "iso",
+"selko": "Pääkaupunkiseudun Kierrätyskeskus Oy hankkii yhden uuden tai vähän käytetyn (enintään 10 000 km) umpikorikuorma-auton logistiikka- ja jakelukäyttöön. Auton pitää olla toimitettuna vuoden 2026 aikana, ja myyjän pitää tarjota tarvittaessa sijaisauto huollon ajaksi."
+},
 "200647": {
 "ala": "Konsultointi ja asiantuntijat",
 "kunta": "Loviisa",
@@ -4058,6 +4067,42 @@
 "pienyritys": "ehka",
 "selko": "Hankintayksikkö etsii kolmen siirrettävän saniteettikontin vuokrausta Tuusulan koulutuspaikan väliaikaiseen käyttöön. Kokonaisuuteen kuuluu kaksi wc-konttia ja yksi suihkukontti. Kyseessä on vuokraus, jonka arvioitu arvo on noin 100 000 euroa."
 },
+"200688": {
+"ala": "IT ja ohjelmistot",
+"kunta": "",
+"maakunta": "",
+"otsikko": "IT-asiantuntijapalvelut DVV:lle: puitejärjestely (NodeJS ja Spring Boot)",
+"perustelu": "Arvioitu arvo on noin 245 miljoonaa euroa, ja hankinta on laaja valtion virastolle, mikä vaatii suurta ja vakiintunutta toimijaa, vaikka yksittäiset asiantuntijatehtävät voisivat olla pienemmille mahdollisia kumppanuuksien kautta.",
+"pienyritys": "iso",
+"selko": "Digi- ja väestötietovirasto hankkii IT-asiantuntijapalveluita puitejärjestelyllä kahdella osa-alueella: NodeJS/TypeScript/JavaScript (10 toimittajaa) ja JVM Spring Boot/Kotlin/Java (8 toimittajaa). Toimittajien kanssa tehdään osa-aluekohtaiset puitesopimukset, ja sama toimittaja voi valikoitua molemmille osa-alueille. Ilmoituksessa ei mainita kestoa tai tarkkaa aikataulua."
+},
+"200693": {
+"ala": "Ajoneuvot ja koneet",
+"kunta": "",
+"maakunta": "Uusimaa",
+"otsikko": "Vaaralan varikon vaihteet – Pääkaupunkiseutu (Kaupunkiliikenne Oy)",
+"perustelu": "Kyse on raitioliikenteen tai joukkoliikenteen varikon vaihteista, jotka vaativat tyypillisesti erikoistuneen ja suuren toimittajan teknisen kelpoisuuden.",
+"pienyritys": "iso",
+"selko": "Pääkaupunkiseudun Kaupunkiliikenne Oy hankkii vaihteita Vaaralan varikolle. Tarkat tekniset vaatimukset ovat liitteessä 1, ja tarjoajan tulee täyttää ne ja liittää ne tarjoukseensa. Hankinta kilpaillaan nopeutetulla avoimella menettelyllä."
+},
+"200694": {
+"ala": "Konsultointi ja asiantuntijat",
+"kunta": "",
+"maakunta": "Kanta-Häme",
+"otsikko": "Riihimäki–Tampere kohtauspaikat: rakennuttajapalvelut 2027–2032",
+"perustelu": "Kyse on laajasta rakennuttajapalvelusta valtion ratahankkeeseen pitkällä aikavälillä, johon tyypillisesti vaaditaan suuren konsulttiyrityksen resursseja ja referenssejä.",
+"pienyritys": "iso",
+"selko": "Väylävirasto etsii rakennuttajapalveluja Riihimäki–Tampere-rataosan uusien kohtauspaikkojen rakentamiseen: rakennuttamista, valvontaa ja suunnittelun hallintaa vuosille 2027–2032. Hankintaan kuuluu myös valinnainen lisätyö Viinikanojan alikulkusillan rakennuttamisesta ja suunnittelun hallinnasta vuosina 2028–2033."
+},
+"200695": {
+"ala": "Rakentaminen ja korjaus",
+"kunta": "",
+"maakunta": "Uusimaa",
+"otsikko": "Siltaurakka UUD1 2027-2028: 9 sillan peruskorjaus ja 2 sillan uusiminen Uudellamaalla",
+"perustelu": "Yhdentoista sillan laajuinen urakka useilla paikkakunnilla vaatii todennäköisesti suuren rakennusliikkeen kykyjä, vaikka osa alikulkukäytävien pienemmistä töistä voisi olla pienemmille toimijoille aliurakkana.",
+"pienyritys": "iso",
+"selko": "Tilaaja etsii urakoitsijaa 11 sillalle Uudellamaalla: 9 sillan peruskorjaukseen ja 2 sillan uusimiseen, mukaan lukien kiertotiejärjestelyt ja purkutyöt. Kohteita ovat mm. Vihtijoen ja Härkäjoen sillat sekä useita kevyen liikenteen alikulkukäytäviä Vantaalla, Järvenpäässä ja Tuusulassa. Työt ajoittuvat vuosille 2027-2028."
+},
 "200698": {
 "ala": "Rakentaminen ja korjaus",
 "kunta": "Pyhäjärvi",
@@ -4102,6 +4147,15 @@
 "perustelu": "Kyseessä on yksittäinen erikoisajoneuvo noin 110 000 euron arvosta, mikä vaatii todennäköisesti ajoneuvokauppaa tai -valmistajaa, joten pienen yrityksen on vaikea tarjota suoraan, ellei ole jälleenmyyjä tai alihankkija.",
 "pienyritys": "ehka",
 "selko": "Keravan kaupunki hankkii yhden erikoisvarustellun, nelivetoisen (4×4) ja automaattivaihteisen avolava-auton kaupungin infran kunnossapitoon. Autoa käytetään liikennemerkkien asennukseen ja huoltoon sekä 24/7 varallaoloon. Hankinta koskee vuotta 2027 ja valinta tehdään halvimman hinnan perusteella."
+},
+"200739": {
+"ala": "Muut",
+"kunta": "",
+"maakunta": "",
+"otsikko": "Tarvikehankinta (ei tarkempaa kuvausta), Suomi",
+"perustelu": "Ilmoituksesta ei selviä tarvikkeiden tarkempi laatu eikä määrä, joten sopivuutta ei voi arvioida luotettavasti.",
+"pienyritys": "ehka",
+"selko": "Kyseessä on tarvikkeiden hankinta. Ilmoituksessa ei ole kerrottu tarkemmin, mitä tarvikkeita ostetaan, eikä aikataulua tai arvoa."
 },
 "200744": {
 "ala": "Muut",
@@ -7531,15 +7585,6 @@
 "perustelu": "Paikalliset maa-ainesten ja sorastuksen toimittajat voivat hyvin tarjota tällaisia palveluita kunnan alueella, ja arvioitu arvo on pienelle toimijalle sopiva.",
 "pienyritys": "sopii",
 "selko": "Kuortaneen kunta kilpailuttaa maa-ainesten toimittamisen, yksityisteiden sorastuksen ja maa-ainesten noudon. Sopimus on voimassa vuodet 2027–2029, ja vuosille 2030 ja 2031 on optio. Arvioitu arvo on noin 60 000 euroa."
-},
-"60915": {
-"ala": "Koulutus ja kulttuuri",
-"kunta": "",
-"maakunta": "",
-"otsikko": "Luonnon monimuotoisuuden suojelun ja ennallistamisen koulutus, koko Suomi",
-"perustelu": "Koulutuspalvelu on osittain jaettu osa-alueisiin, mikä voi mahdollistaa pienenkin kouluttajan osallistumisen, mutta laajuus ja vaadittu osaaminen eivät ilmoituksessa selviä.",
-"pienyritys": "ehka",
-"selko": "Jotpa hankkii koulutusta luonnon monimuotoisuuden suojeluun ja ennallistamiseen. Koulutus sisältää ennallistamishankkeiden suunnittelun valuma-aluetasolla, ennallistamistoimien toteuttamisen soilla ja metsissä sekä kaupunkiluonnon monimuotoisuuden lisäämisen. Ennallistamisen koulutussisällöt pilotoidaan ja palautetta käytetään ammatillisten tutkintojen perusteiden kehittämiseen."
 },
 "60930": {
 "ala": "IT ja ohjelmistot",
@@ -11743,15 +11788,6 @@
 "perustelu": "Kokonaisarvo on erittäin suuri ja hankinta vaatii laajaa ympärivuorokautista henkilöstö- ja tilaorganisaatiota, joten pieni yritys ei realistisesti pysty tarjoamaan kokonaisuutta, vaikka yksittäinen osakohde voisi olla mahdollinen suuremmille paikallisille toimijoille.",
 "pienyritys": "iso",
 "selko": "Vantaan ja Keravan hyvinvointialue hankkii yksityisiltä palveluntuottajilta ympärivuorokautista palveluasumista ikääntyneille. Palvelu sisältää seitsemän osakohdetta, kuten suomen- ja ruotsinkielisille, erittäin haastavasti käyttäytyville, päihdetaustaisille ja aistivammaisille vanhuksille tarkoitetun asumisen sekä lyhytaikaista asumista. Sopimuskausi alkaa vuonna 2027 ja hankinnan arvioitu arvo on 285 miljoonaa euroa."
-},
-"63505": {
-"ala": "Konsultointi ja asiantuntijat",
-"kunta": "",
-"maakunta": "Pirkanmaa",
-"otsikko": "Riihimäki-Tampere rataosan kohtauspaikat, rakennuttajapalvelut",
-"perustelu": "Kyse on laajasta rataverkon rakennuttajapalvelusta pitkälle aikavälille, joka vaatii yleensä suuren asiantuntijaorganisaation.",
-"pienyritys": "iso",
-"selko": "Väylävirasto kilpailuttaa rakennuttajapalveluja uusien kohtauspaikkojen rakentamiseen Riihimäki-Tampere rataosalle vuosina 2027–2032. Mukana on myös valvonta- ja suunnittelutehtäviä sekä optio Viinikanojan alikulkusillan rakennuttamiseen ja suunnitteluun vuosina 2028–2033."
 },
 "63508": {
 "ala": "Kiinteistöhuolto ja siivous",
