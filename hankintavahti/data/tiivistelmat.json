@@ -1574,15 +1574,6 @@
 "pienyritys": "ehka",
 "selko": "Sansia Oy perustaa dynaamisen hankintajärjestelmän, josta sen omistaja-asiakkaat voivat hankkia sairaala- ja hoivasänkyjä patjoineen sekä sänkyihin liittyviä tarvikkeita. Mukana ovat mm. sähkösäätöiset ja ei-sähkösäätöiset sängyt vastasyntyneille, lapsille, aikuisille ja tehohoitoon, sekä paarisängyt, pesusängyt, synnytyssängyt ja tippatelineet. Järjestelmä on voimassa 31.12.2030 asti."
 },
-"200001": {
-"ala": "Koulutus ja kulttuuri",
-"kunta": "Joensuu",
-"maakunta": "Pohjois-Karjala",
-"otsikko": "Kortti- ja lupakoulutukset TOIMI-hankkeen asiakkaille, Joensuu",
-"perustelu": "Koulutukset ovat yksittäisille osallistujille ja ilmoituksessa on seitsemän erillistä osiota, joihin pienikin kouluttaja voi tarjota.",
-"pienyritys": "sopii",
-"selko": "Joensuun kaupunki ja Pohjois-Karjalan hankintatoimi hakee koulutuspalveluntuottajia, jotka järjestävät yksittäisille asiakkaille työelämään tarvittavia kortti- ja pätevyyskoulutuksia, kuten tulityökortin, trukkikortin ja hygieniapassin. Sopimuskausi on 1.1.2027–30.9.2029, ja koulutuksia voi olla lähiopetuksena, verkossa tai näiden yhdistelmänä. Arvioitu määrä on enintään noin 1000 koulutusta, mutta määrä ei ole sitova."
-},
 "200003": {
 "ala": "Sosiaali- ja terveyspalvelut",
 "kunta": "",
@@ -2006,15 +1997,6 @@
 "pienyritys": "iso",
 "selko": "HUS-yhtymä hakee yhtä palveluntuottajaa toimittamaan ja kuljettamaan ateriat ryhmäkoteihin kolmeen kaupunkiin: Lahteen, Hämeenlinnaan ja Järvenpäähän. Lahdessa ja Hämeenlinnassa ateriat tarjoillaan joka päivä, Järvenpäässä arkisin. Sopimus on kaksi vuotta määräaikainen, alkaa 11.5.2027 ja jatkuu sen jälkeen toistaiseksi."
 },
-"200115": {
-"ala": "Kuljetus ja logistiikka",
-"kunta": "Turku",
-"maakunta": "Varsinais-Suomi",
-"otsikko": "Joukkoliikenteen linjaliikennöinti Turussa, 23 linjaa (kohteet 1–4)",
-"perustelu": "Kyse on laajasta linjaliikennöinnistä useilla linjoilla ja kohteilla, mikä vaatii yleensä suuren bussiliikennöitsijän kalustoa, kuljettajia ja toimintakykyä, vaikka kohteita voi tarjota osittain.",
-"pienyritys": "iso",
-"selko": "Turun kaupunki hankkii bussiliikennöintiä 23 seudullisen joukkoliikenteen linjalle, kuten linjat 201, 206, 301, 302, 303, 401, 402, L1–L7, N-linjat ja R1–R2 sekä V1–V5. Hankinta on jaettu neljään kohteeseen, ja jokaiseen valitaan yksi toimittaja. Sopimuskausi on 1.7.2027–30.6.2028."
-},
 "200118": {
 "ala": "Sosiaali- ja terveyspalvelut",
 "kunta": "",
@@ -2375,15 +2357,6 @@
 "pienyritys": "iso",
 "selko": "Helsingin yliopisto hankkii psykoterapeuttikoulutuksen palveluja. Tarkempi sisältö ja vaatimukset löytyvät ilmoituksen liitteestä 1. Aikataulua tai kestoa ei ilmoituksessa kerrota."
 },
-"200221": {
-"ala": "Konsultointi ja asiantuntijat",
-"kunta": "Naantali",
-"maakunta": "Varsinais-Suomi",
-"otsikko": "Perintäpalveluiden hankinta, Naantalin kaupunki",
-"perustelu": "Perintäpalvelut ovat yleensä ammattimaisia palveluita, joihin pienet yritykset voivat osallistua, mutta laajuus ja vaatimukset selviävät vasta liitteistä.",
-"pienyritys": "ehka",
-"selko": "Naantalin kaupunki hankkii perintäpalveluita eli saatavien perintää. Tarkat vaatimukset ovat tarjouspyynnön liitteissä. Aikataulua tai kestoa ei ilmoituksessa kerrota."
-},
 "200236": {
 "ala": "Maa-, metsä- ja ympäristötyöt",
 "kunta": "Mäntsälä",
@@ -2455,15 +2428,6 @@
 "perustelu": "Hankinnan kokonaisarvo on erittäin suuri ja vaatii laajaa tuotetarjontaa sekä palvelukykyä koko Suomessa, joten pienen yrityksen on vaikea täyttää vaatimuksia yksin, vaikka yksittäiset sisäiset kilpailutukset voivat olla pienempiä.",
 "pienyritys": "iso",
 "selko": "Hansel Oy hankkii dynaamiseen hankintajärjestelmään varavoimakoneita (kannettavat, siirrettävät ja kiinteät) sekä polttoainesäiliöitä ja niihin liittyviä palveluja, kuten suunnittelua, asennusta, koulutusta, huoltoa ja siirtoa. Järjestelmä on voimassa vuoden 2027 hankintavaiheen ajan, ja hyväksytyt toimittajat voivat tarjota asiakkaiden sisäisissä kilpailutuksissa. Ennakoitu kokonaisarvo on enintään 100 miljoonaa euroa ilman ALV:a."
-},
-"200274": {
-"ala": "Rakentaminen ja korjaus",
-"kunta": "Helsinki",
-"maakunta": "Uusimaa",
-"otsikko": "Mannerheiminaukion korjaus, kokonaisurakka, Helsinki",
-"perustelu": "Kokonaisurakka vaatii pääurakoitsijan rooliin suuren toimijan, koska työ on laaja ja siinä on useita osakokonaisuuksia ja tiukka aikataulu, vaikka alihankintaa voi antaa edelleen.",
-"pienyritys": "iso",
-"selko": "Helsingin kaupunki hankkii Mannerheiminaukion korjaustyöt kokonaisurakkana. Urakoitsija toimii pääurakoitsijana ja vastaa työmaan johtamisesta, ja työ tehdään kiinteällä kokonaishinnalla. Työt tulee olla valmiit ja tarkastettu 30.11.2027 mennessä."
 },
 "200280": {
 "ala": "Konsultointi ja asiantuntijat",
@@ -2563,15 +2527,6 @@
 "perustelu": "Vaatii ammattilaistason laitteita ja henkilöstöä jopa tuhannen hengen tilaisuuksiin useamman rinnakkaisen tapahtuman tarpeisiin, mikä edellyttää yleensä suuremman toimijan kapasiteettia, vaikka osa-alueiden jako voi tarjota pienemmillekin mahdollisuuden.",
 "pienyritys": "iso",
 "selko": "Aalto-yliopisto hankkii tapahtumatekniikkaa isoihin räätälöityihin tapahtumakokonaisuuksiin ja ulkoilmatapahtumiin. Palveluun kuuluvat äänentoisto, valaisu, kuvatekniikka, lavarakenteet sekä verkkolähetykset ja hybriditapahtumat, mukaan lukien suunnittelu ja rakentaminen. Hankinta on osa kolmen osa-alueen kokonaisuutta, ja tämä ilmoitus koskee vain osa-aluetta 3. Kestoa tai aikataulua ei ilmoitettu."
-},
-"200309": {
-"ala": "Sosiaali- ja terveyspalvelut",
-"kunta": "",
-"maakunta": "Uusimaa",
-"otsikko": "Vammaisten asumispalveluiden hankinta Länsi-Uudellamaalla",
-"perustelu": "Hankinta on laaja ja kattaa useita palveluluokkia ympärivuorokautisesta asumisesta päivätoimintaan, mikä vaatii pääsääntöisesti suurta, monialaista palveluntuottajaa, vaikka osa-alueittain tarjoaminen on mahdollista.",
-"pienyritys": "iso",
-"selko": "Länsi-Uudenmaan hyvinvointialue hankkii asumispalveluita vammaisille henkilöille. Hankinta jakautuu kuuteen osa-alueeseen: tuettuun asumiseen, yhteisölliseen asumiseen, ympärivuorokautiseen asumisen tukeen, vaativaan asumisen tukeen ja vaativan tuen päivätoimintaan, lyhytaikaiseen huolenpitoon sekä lapsen asumisen tukeen. Aikataulua tai kestoa ei ilmoituksessa kerrota."
 },
 "200312": {
 "ala": "Konsultointi ja asiantuntijat",
@@ -2861,15 +2816,6 @@
 "pienyritys": "sopii",
 "selko": "Pohjois-Karjalan hankintatoimi etsii toimittajaa ATK-pientarvikkeille. Sopimuskausi on 1.3.2027–30.4.2029, ja sopimusta voi lisäksi jatkaa toistaiseksi voimassa olevana. Tarjous on sitova ja tehdään suomeksi."
 },
-"200413": {
-"ala": "Sosiaali- ja terveyspalvelut",
-"kunta": "",
-"maakunta": "Uusimaa",
-"otsikko": "Opioidikorvaushoidon palvelut, Länsi-Uusimaa",
-"perustelu": "Arvioitu arvo on 12 miljoonaa euroa ja hankinta vaatii laajaa palvelukokonaisuutta eri osa-alueineen, mikä käytännössä edellyttää suurta toimijaa, vaikka yksittäisiin osa-alueisiin voi osallistua.",
-"pienyritys": "iso",
-"selko": "Länsi-Uudenmaan hyvinvointialue hankkii opioidikorvaushoidon palveluja hoidossa oleville asiakkaille. Hankinta on jaettu neljään osa-alueeseen: perustason korvaushoito, laajennettu palvelu (kaksi osakohdetta), lääkehoidon jälkeinen psykososiaalinen hoito ja lääkejako viikonloppuisin ja arkipyhinä, sekä optiona aloitusvaihe. Tarjous on jätettävä jokaiselle osa-alueelle erikseen, osatarjoukset eivät ole sallittuja."
-},
 "200416": {
 "ala": "IT ja ohjelmistot",
 "kunta": "",
@@ -2905,15 +2851,6 @@
 "perustelu": "Kyseessä on laaja rakennusurakka (noin 2 300 kerrosneliömetriä, purkua, saneerausta ja uudisrakentamista), mikä vaatii yleensä suuremman rakennusliikkeen, vaikka pienempi toimija voisi mahdollisesti olla aliurakoitsijana.",
 "pienyritys": "iso",
 "selko": "Pyhäjärven seurakunta hakee rakennusurakoitsijaa uuden seurakuntakeskuksen rakentamiseen kirkkosalin yhteyteen. Työhön kuuluu vanhojen rakennusten purkaminen, kirkkorakennuksen saneeraus, uudisrakennus ja talousrakennus sekä pihan muutostyöt. Aikataulua ja arvoa ei ilmoitettu."
-},
-"200422": {
-"ala": "Sähkö, LVI ja talotekniikka",
-"kunta": "Helsinki",
-"maakunta": "Uusimaa",
-"otsikko": "Pienet LVIS-työt Helsingissä, puitejärjestely 2027–2028",
-"perustelu": "Yksittäiset työt ovat alle 10 000 euroa ja osa-alueet jaettu, eli pienet paikalliset LVIS-yritykset voivat realistisesti tarjota, vaikka puitejärjestely kokonaisuudessaan on suuri.",
-"pienyritys": "sopii",
-"selko": "Helsingin kaupungin rakentamispalveluliikelaitos Stara hakee useita pienehköjä LVIS-urakoitsijoita kolmeen osa-alueeseen: pienet sähkötyöt, pienet putkityöt ja pienet ilmanvaihtotyöt. Yksittäiset työt ovat alle 10 000 euron arvoisia, ja puitejärjestely on voimassa 1.4.2027–31.3.2029, johon sisältyy kahden vuoden optiokausi. Tilaajalla ei ole vähimmäistilausmäärää."
 },
 "200423": {
 "ala": "Rakentaminen ja korjaus",
@@ -3157,15 +3094,6 @@
 "perustelu": "Yhtenä kokonaisurakkana kilpailutettu, 2,5 miljoonan euron arvoinen julkisivu- ja kattoremontti kahdessa kohteessa vaatii todennäköisesti suuren rakennusliikkeen tai työyhteenliittymän resursseja.",
 "pienyritys": "iso",
 "selko": "Helsingin Toimitilat etsii urakoitsijaa kahden Helsingin kohteen julkisivurappausten ja vesikattotöiden korjaamiseen. Kohteet ovat Sturenkatu 12-14 (suojeltu kulttuurihistoriallinen kohde) ja Minervankatu 3 (vuonna 1938 valmistunut asuinrakennus). Työ kilpaillaan yhtenä kokonaisuutena, ja halvin kokonaishinta voittaa."
-},
-"200498": {
-"ala": "Kalusteet ja tarvikkeet",
-"kunta": "Turku",
-"maakunta": "Varsinais-Suomi",
-"otsikko": "Museokokoelmien säilytyslaatikot ja pakkausmateriaalit, Turku",
-"perustelu": "Hankinta on jaettu seitsemään osa-alueeseen, ja jokaiseen valitaan yksi toimittaja, joten pieni pakkausmateriaalien toimittaja voi tarjota osan kokonaisuudesta.",
-"pienyritys": "sopii",
-"selko": "Turun kaupunki hankkii säilytyslaatikoita ja pakkausmateriaaleja Turun kaupunginmuseon ja WAM nykytaiteen museon kokoelmiin. Materiaaleja tarvitaan kokoelmien muuttoon vuonna 2029 valmistuvaan kokoelmakeskukseen. Sopimus on tavoitteellisesti 1.2.2027–31.1.2029, ja sitä voidaan jatkaa enintään kahdella vuodella. Valokuvakokoelman materiaalien sopimus alkaa vasta 1.11.2027."
 },
 "200501": {
 "ala": "Rakentaminen ja korjaus",
@@ -3923,6 +3851,15 @@
 "pienyritys": "iso",
 "selko": "Varsinais-Suomen hyvinvointialue hakee tarjouksia T-sairaalan hissien peruskorjaukseen tarjouspyynnön ja liitteiden mukaan. Työn aikataulua tai kestoa ei ilmoituksessa kerrota. Arvioitu arvo on jätetty ilmoittamatta."
 },
+"200765": {
+"ala": "Sähkö, LVI ja talotekniikka",
+"kunta": "Pori",
+"maakunta": "Satakunta",
+"otsikko": "Sähköverkon käytön palvelut, Pori",
+"perustelu": "Sopimus on pitkäaikainen ja kattaa kaksi tilaajaa, ja mukana on mahdollinen henkilöstön siirto liikkeen luovutuksen kautta, mikä viittaa suurempaan toimijaan.",
+"pienyritys": "iso",
+"selko": "Pori Energia Sähköverkot Oy ja Karhu Sähköverkot Oy hankkivat sähköverkon käytön palveluita yhdeltä palveluntuottajalta pitkäaikaiseen kumppanuuteen. Hankintasopimus on määräaikainen neljäksi vuodeksi, minkä jälkeen se jatkuu toistaiseksi. Tarkemmat tiedot kerrotaan rajoitetun menettelyn ehdokkaille."
+},
 "200766": {
 "ala": "Sosiaali- ja terveyspalvelut",
 "kunta": "",
@@ -4301,15 +4238,6 @@
 "pienyritys": "iso",
 "selko": "HUS-yhtymä hankkii ulkopuolisilta toimittajilta patologian näytevastauslausuntoja, joita virkalääkärit eivät ehdi tehdä. Lausunnot tehdään toimittajan omista tiloista verkkoyhteyksien kautta, arviolta 20 000 lausuntoa vuodessa. Sopimus alkaa 1.3.2027 ja on voimassa kaksi vuotta, sen jälkeen toistaiseksi."
 },
-"200857": {
-"ala": "Konsultointi ja asiantuntijat",
-"kunta": "Hämeenlinna",
-"maakunta": "Kanta-Häme",
-"otsikko": "Vesihuoltosuunnitelman laadinta, Hämeenlinna",
-"perustelu": "Vaatii vesihuollon teknistä asiantuntemusta, maankäytön suunnittelua ja useamman kunnan yhteensovittamista, joten sopii todennäköisemmin suuremmalle konsulttitoimijalle.",
-"pienyritys": "iso",
-"selko": "Hämeenlinnan kaupunki hankkii palveluna vesihuoltosuunnitelman laadinnan. Suunnitelmassa kuvataan vesihuollon nykytila, kehittämistarpeet ja tulevat ratkaisut sekä päivitetään vesihuoltolaitoksen toiminta-alueet. Hankinta ei ilmoita kestoa eikä arvoa, ja siihen osallistuu myös Hattula ja Akaa."
-},
 "200859": {
 "ala": "Rakentaminen ja korjaus",
 "kunta": "Luoto",
@@ -4670,15 +4598,6 @@
 "pienyritys": "iso",
 "selko": "Turun kaupunki hakee yhtä palveluntuottajaa pitämään Föri-lauttaa liikenteessä joen yli Turussa kaupungin aikataulun mukaan. Sopimus on 23.4.2027–30.4.2029, ja kaupungilla on optio jatkaa 3 vuodella. Mukana ovat myös lautan ylläpito ja kerran vuodessa tehtävä telakointi huolto-ohjelman mukaan."
 },
-"200967": {
-"ala": "Muut",
-"kunta": "",
-"maakunta": "",
-"otsikko": "Turvallisuustekniikka ja -palvelut Fintrafficin konsernille 2026–2030",
-"perustelu": "Hankinta on laaja ja kattaa koko konsernin, mutta osa-alueet on jaettu erikseen, joten pienempi toimija voi tarjota yksittäiselle osa-alueelle, esimerkiksi turvakalusteisiin tai fyysiseen turvallisuuteen.",
-"pienyritys": "ehka",
-"selko": "Fintraffic hankkii turvallisuustekniikkaa ja siihen liittyviä palveluita koko konsernilleen vuosille 2026–2030. Hankinta jakautuu yhdeksään osa-alueeseen: kameravalvonta, kulunvalvonta, lukitusjärjestelmät, turvakalusteet, dronevalvonta, varavoimalaitteet, fyysinen turvallisuus (aidat, portit, puomit), asiantuntijapalvelut sekä varastointi ja varautuminen. Tarkemmat vaatimukset ovat tarjouspyynnön liitteissä."
-},
 "200970": {
 "ala": "IT ja ohjelmistot",
 "kunta": "",
@@ -4823,15 +4742,6 @@
 "pienyritys": "iso",
 "selko": "Turun kaupunki etsii urakoitsijaa uusimaan Kupittaan jalkapallostadionin tekonurmen FIFA Quality Pro -tason vaatimusten mukaiseksi. Urakkaan kuuluu vanhan nurmen purku ja kuljetus, uuden nurmen asennus, sertifiointi ja 3 vuoden takuu. Lisäoptioina voi tarjota vanhan nurmen asennusta kahdelle harjoituskentälle ja takuun pidennystä vuodella."
 },
-"201025": {
-"ala": "Muut",
-"kunta": "",
-"maakunta": "",
-"otsikko": "Itämeren ja järvien pohjaeläinnäytteiden poiminta ja määritys 2026–2027",
-"perustelu": "Työ on jaettu hankinta-alueisiin, mikä helpottaa pienen toimijan osallistumista, mutta näytemäärät ja laboratoriomäärityksen vaatimukset ovat mittavia ja useat alueet on varattu isoille näytteenottolaitoksille.",
-"pienyritys": "ehka",
-"selko": "Lupa- ja valvontavirasto hakee palveluntarjoajaa pohjaeläinnäytteiden poimintaan, lajimääritykseen ja tulosten toimittamiseen ympäristöhallinnon järjestelmään Itämeren rannikolla ja järvissä. Työ koskee syksyn 2026 näytteitä ja optiona syksyn 2027 näytteitä; tulokset on toimitettava viimeistään 31.3.2028 (2026) ja 31.12.2028 (2027)."
-},
 "201029": {
 "ala": "Sosiaali- ja terveyspalvelut",
 "kunta": "",
@@ -4885,15 +4795,6 @@
 "perustelu": "Tarjous jätetään myymälöittäin ja suurpiireittäin, enintään kuusi toimittajaa per suurpiiri, eikä liikevaihtovaatimuksia aseteta, mikä tukee pienten myymälöiden osallistumista.",
 "pienyritys": "sopii",
 "selko": "Helsingin kaupunki hankkii elintarvikkeita ja muita vähittäiskaupan tuotteita kasvatuksen ja koulutuksen toimialan kohteille kivijalkamyymälöistä ja verkkokaupasta Bosti-tilauksella. Sopimuskausi on 1.3.2027–31.12.2028, ja siihen sisältyy mahdollisuus yhden vuoden optiokauteen. Hankinta on jaettu Helsingin seitsemään suurpiiriin, ja tarjous jätetään erikseen jokaisesta myymälästä."
-},
-"201042": {
-"ala": "Markkinointi ja viestintä",
-"kunta": "",
-"maakunta": "Uusimaa",
-"otsikko": "Markkinointi- ja viestintäpalvelut THL:lle, Helsinki/Uusimaa-alue",
-"perustelu": "Kokonaisarvo 3,6 miljoonaa euroa ja laaja monikanavainen kokonaisuus vaativat todennäköisesti suuremman toimijan, vaikka yksittäisiä toimeksiantoja voisi tehdä pienempikin toimittaja.",
-"pienyritys": "iso",
-"selko": "Terveyden ja hyvinvoinnin laitos (THL) hankkii markkinointi- ja viestintäpalveluita: pienempien kampanjoiden suunnittelua, esitteiden ja tapahtumamateriaalien taittoa sekä infografiikoiden visualisointia. Sopimus alkaa 1.3.2027 ja kestää 3 vuotta, mahdollisuus jatkaa 3 vuodella. Toimeksiannot tilataan erikseen, eikä määrää ole taattu."
 },
 "201043": {
 "ala": "Rakentaminen ja korjaus",
@@ -5642,6 +5543,15 @@
 "pienyritys": "iso",
 "selko": "Kanta-Hämeen hyvinvointialue hankkii rakennuttajakonsultointia Riihimäen sote-keskushankkeen suunnitteluvaiheeseen vuodelle 2027, ja sopimusta voidaan jatkaa optiona vuoteen 2031. Optiona voi myös tilata rakennus-, LVIAJ- ja sähkötöiden valvojia."
 },
+"201231": {
+"ala": "Muut",
+"kunta": "Helsinki",
+"maakunta": "Uusimaa",
+"otsikko": "Vuokratyövoimapalvelut Kansallisoopperalle ja -baletille, Helsinki",
+"perustelu": "Hankinta on jaettu kuuteen osa-alueeseen, joista yksittäiseen työvoimatehtävään voi tarjota myös pienempi toimija.",
+"pienyritys": "sopii",
+"selko": "Suomen kansallisooppera ja -baletti hankkii vuokratyövoimaa teknisille osastoille ja aulapalveluihin. Hankinta on jaettu kuuteen osa-alueeseen: aulapalvelut, naamioitsija/pukija/pukuhuoltaja, tarpeisto, näyttämö- ja valaistusosasto, yleisötyön tekninen työntekijä sekä puvuston tuotanto (ompelija ja vaatturi). Arvioitu arvo ja aikataulu eivät selviä ilmoituksesta, joten tarkemmat tiedot löytyvät tarjouspyynnöstä."
+},
 "201232": {
 "ala": "Konsultointi ja asiantuntijat",
 "kunta": "Nurmijärvi",
@@ -5957,6 +5867,15 @@
 "pienyritys": "ehka",
 "selko": "Kuopion kaupunki hakee urakoitsijaa purkamaan kymmenen rakennusta osoitteessa Koirakaarre 172 Kuopiossa. Purettavaa on noin 700 brm2 ja 2 500 m3, ja urakoitsija toimii koko urakan pääurakoitsijana. Tarjoajille järjestetään yhteinen esittelytilaisuus 28.12.2026 klo 12.00 kiinteistön edessä. Urakan kestoa tai arvioitua arvoa ei ilmoitettu."
 },
+"201295": {
+"ala": "IT ja ohjelmistot",
+"kunta": "Pyhäranta",
+"maakunta": "Varsinais-Suomi",
+"otsikko": "Pyhärannan kunnan ICT-peruspalvelut, palvelinhallinta ja etätuki",
+"perustelu": "Palvelut ovat osin paikallisia (lähitukea) ja osin etänä toteutettavia, mutta vaativat Windows-palvelin- ja Microsoft 365 -osaamista sekä mahdollisesti laajaa kokonaisuutta, joten pienyrityksen tarjous voi onnistua vain yhteistyössä tai osakokonaisuuksilla.",
+"pienyritys": "ehka",
+"selko": "Pyhärannan kunta hankkii ICT-peruspalveluja, kuten Windows-palvelimien ja Microsoft 365 -pilvipalvelujen hallintaa, työasemien etätukea ja tarvittaessa lähitukea. Hankinnassa valitaan kokonaistaloudellisesti edullisin toimittaja, ja mobiililaitteiden MDM-järjestelmä on valinnainen. Tarkat ehdot löytyvät hankinta-asiakirjoista."
+},
 "201296": {
 "ala": "Rakentaminen ja korjaus",
 "kunta": "Jyväskylä",
@@ -5974,6 +5893,15 @@
 "perustelu": "Hankinta on jaettu osa-alueisiin ja kotihoito-osuus voi sopia pienelle paikalliselle toimijalle, mutta 7,6 miljoonan arvo ja asumisyksikköjen vaatimukset suosivat suurempia toimijoita.",
 "pienyritys": "ehka",
 "selko": "Varsinais-Suomen hyvinvointialue hakee palveluntuottajia vammaisten lasten lyhytaikaiseen huolenpitoon. Palvelu toteutetaan joko ympärivuorokautisessa palveluasumisyksikössä tai kotihoitona, ja hankinta on jaettu kahteen osa-alueeseen. Arvioitu hankinnan arvo on noin 7,6 miljoonaa euroa; tarkat sopimusajat ja kestot löytyvät tarjouspyynnöstä."
+},
+"201305": {
+"ala": "Muut",
+"kunta": "Kirkkonummi",
+"maakunta": "Uusimaa",
+"otsikko": "Jätehuoltopalvelut Kirkkonummi ja Siuntio 2027–2031",
+"perustelu": "Arvo on pieni ja kohteita on useita, mutta palvelu vaatii jätehuollon kokonaisuuden hallintaa, joten paikallinen pienyritys voi tarjota joko yksittäisiin kohteisiin tai yhteistyössä.",
+"pienyritys": "ehka",
+"selko": "Kirkkonummen ja Siuntion seurakuntayhtymät hankkivat jätehuoltopalveluita vuosille 2027–2031. Palveluita tarvitaan useassa eri kohteessa, ja hinnat ja tarkemmat vaatimukset ovat liitteessä. Arvioitu arvo on noin 150 000 euroa."
 },
 "201307": {
 "ala": "Kalusteet ja tarvikkeet",
@@ -6479,6 +6407,33 @@
 "pienyritys": "iso",
 "selko": "Kuusamon kaupunki hankkii siirtokelpoisen päiväkodin vuokrauksen Uunikulmantien 3 päiväkodin pihapiiriin Rukatunturille. Toimittaja suunnittelee ja toteuttaa rakennuksen valmiiksi, LVISA-töineen. Päiväkodin tulee olla valmis elokuussa 2027."
 },
+"201420": {
+"ala": "Konsultointi ja asiantuntijat",
+"kunta": "Helsinki",
+"maakunta": "Uusimaa",
+"otsikko": "Vuosaaren sataman maasähkö: rakennuttamispalvelut, Helsinki",
+"perustelu": "Kyseessä on laaja, monivuotinen sataman sähköjärjestelmän rakennuttamiskokonaisuus, joka vaatii suurta asiantuntijaorganisaatiota ja vastuunkantokykyä, vaikka osa tehtävistä voisi olla alihankittavissa pienemmille toimijoille.",
+"pienyritys": "iso",
+"selko": "Helsingin Satama Oy hankkii rakennuttamis- ja asiantuntijapalveluja Vuosaaren sataman maasähköjärjestelmän toteutukseen. Palveluihin kuuluvat hankkeen projektinjohto, suunnittelun ohjaus, rakennus- ja asennustöiden valvonta sekä turvallisuuskoordinointi. Perusosan kesto on noin kaksi vuotta, ja lisäksi tilaaja voi tilata optioina laajennuksen valvonnan ja takuuaikaiset valvontatehtävät."
+},
+"201422": {
+"ala": "Konsultointi ja asiantuntijat",
+"kunta": "",
+"maakunta": "",
+"otsikko": "Sertifiointiarviointilaitos ISO27001-, ISO22301- ja ISO27701-sertifiointeihin (Valtori)",
+"perustelu": "Akkreditoidun sertifiointilaitoksen vaatimus ja koko hankinnan yhden toimittajan malli vaativat erikoistunutta, suurta toimijaa.",
+"pienyritys": "iso",
+"selko": "Valtori etsii sertifiointiarviointilaitosta, joka sertifioi organisaation tietoturva-, jatkuvuus- ja tietosuojajärjestelmät (ISO27001, ISO22301, ISO27701). Sopimus tehdään yhden toimittajan kanssa viideksi vuodeksi, ja arvioitu arvo on 185 000 euroa. Kaikki sertifioinnit liittyvät toisiinsa, joten hankinta ei ole jaettu osiin."
+},
+"201423": {
+"ala": "Rakentaminen ja korjaus",
+"kunta": "Helsinki",
+"maakunta": "Uusimaa",
+"otsikko": "Rakentamisen pinnoitukset, Helsinki (Stara)",
+"perustelu": "Osiin jaettu puitejärjestely, jossa valitaan jopa kolme toimittajaa, voi sopia pienelle paikalliselle pinnoittajalle, mutta laaja tarjottavien pinnoitusten ja palvelujen kirjo sekä kiinteä laatu- ja hintakilpailu vaativat resursseja.",
+"pienyritys": "ehka",
+"selko": "Helsingin kaupungin rakentamispalveluliikelaitos Stara hankkii rakentamisen pinnoituspalveluja osastojensa käyttöön. Hankinta on puitejärjestely, johon valitaan 1–3 toimittajaa, ja sopimuskausi on alustavasti 2027–2029 kahden optiovuoden kanssa. Arvioitu enimmäisarvo optioineen on 785 000 €."
+},
 "201429": {
 "ala": "Rakentaminen ja korjaus",
 "kunta": "Oulu",
@@ -6496,6 +6451,51 @@
 "perustelu": "Hankinta on kertaluonteinen erä, joka ei ole jaettu osiin, ja vaatii todennäköisesti tekstiilivalmistajan tai -jakelijan kykyä toimittaa yhtenäisiä tuotteita suurina määrinä.",
 "pienyritys": "iso",
 "selko": "Helsingin pelastuslaitos hankkii vuosina 2027–2029 kevytasuja (housut ja takit) sekä talvitakkeja omiin toimintoihinsa. Vaatteiden tulee kestää kovaa ammattikäyttöä ja olla toiminnallisia. Ensimmäinen tilaus on arviolta tammi–helmikuussa 2027, ja lisätilauksia voi tulla vuosina 2028 ja 2029."
+},
+"201434": {
+"ala": "Maa-, metsä- ja ympäristötyöt",
+"kunta": "",
+"maakunta": "",
+"otsikko": "Metsäteiden sorastus ja talviteiden rakennus, useita alueita Lapissa, Pohjanmaa-Kainuussa ja Etelä-Suomessa",
+"perustelu": "Erissä on paikallisia työalueita (esim. Taivalkoski, Pudasjärvi, Nurmes, Sulkava, Kemijärvi), mutta ilmoitus on laaja, useita eriä ja arvo on jättänyt ilmoittamatta, joten sopivuus riippuu erän koosta ja vaatimuksista.",
+"pienyritys": "ehka",
+"selko": "Metsähallitus Metsätalous Oy hakee urakoitsijoita metsäteiden sorastukseen, tienrakentamiseen ja talviteiden perustamiseen. Työt jaetaan useaan erään eri alueille, ja sopimukset alkavat vuonna 2027. Useimmat sopimukset ovat kestoltaan 1+1 vuotta, osa vain 1 vuoden."
+},
+"201435": {
+"ala": "Rakentaminen ja korjaus",
+"kunta": "Helsinki",
+"maakunta": "Uusimaa",
+"otsikko": "Pienet LVIS-työt Helsingissä, puitejärjestely 2027–2028",
+"perustelu": "Pienet, alle 10 000 euron yksittäiset työt jaetaan kolmeen osa-alueeseen ja puitejärjestelyyn valitaan 4–10 toimittajaa, mikä on pienelle paikalliselle LVIS-yritykselle realistinen mahdollisuus.",
+"pienyritys": "sopii",
+"selko": "Helsingin kaupungin rakentamispalveluliikelaitos Stara hankkii pieniä sähkö-, putki- ja ilmanvaihtotöitä Helsingin alueella. Puitejärjestely kestää 1.4.2027–31.3.2029, ja siinä on mahdollisuus kahden vuoden optiokauteen. Yksittäiset työt ovat alle 10 000 € (alv 0 %), ja hankintamäärät ovat arvioita ilman vähimmäistilausta."
+},
+"201441": {
+"ala": "Rakentaminen ja korjaus",
+"kunta": "Parainen",
+"maakunta": "Varsinais-Suomi",
+"otsikko": "Paraisten asumispalveluyksikön uudisrakennus, KVR-urakka",
+"perustelu": "KVR-urakka iso rakennushanke, jossa suunnittelu ja toteutus yhdessä, vaatii yleensä suuren rakennusalan toimijan.",
+"pienyritys": "iso",
+"selko": "Varsinais-Suomen hyvinvointialue hankkii uudisrakennuksen Paraisille ikääntyneiden palveluasumiseen. Uusi rakennus korvaa nykyisen Koivukodon asunnot ja sisältää 45 ympärivuorokautisen palveluasumisen asuntoa sekä 15 yhteisöllisen asumisen asuntoa. Hankkeen aikataulua tai kestoa ei ilmoituksessa kerrota."
+},
+"201447": {
+"ala": "Maa-, metsä- ja ympäristötyöt",
+"kunta": "Tuusula",
+"maakunta": "Uusimaa",
+"otsikko": "Etelä-Tuusulan viheralueiden ja piha-alueiden kunnossapito (3 osa-aluetta)",
+"perustelu": "Osa-alueet ovat jaettu ja paikallisia, mutta osa-alueet ovat laajoja (22–42 ha), joten pienen yrityksen on arvioitava kantokykynsä, ja voi tarjota yhteen osa-alueeseen.",
+"pienyritys": "ehka",
+"selko": "Tuusulan kunta etsii toimittajia Etelä-Tuusulan viheralueiden (puistot, leikkipuistot, liikenneviheralueet) ja noin 40 kunnan kiinteistön (pääosin koulujen ja päiväkotien) piha-alueiden hoitoon ja puhtaanapitoon. Työ jaetaan kolmeen osa-alueeseen, ja jokaiselle valitaan yksi toimittaja. Sopimus on voimassa 1.5.2027–31.12.2030, ja sitä voi jatkaa enintään kahdella vuodella."
+},
+"201450": {
+"ala": "Muut",
+"kunta": "Lappeenranta",
+"maakunta": "Etelä-Karjala",
+"otsikko": "Aaltodispersiivinen röntgenfluoresenssianalysaattori (WDXRF) – LUT, Lappeenranta",
+"perustelu": "Kyseessä on kallis tieteellinen analyysilaite, jonka toimittajina ovat yleensä suuret kansainväliset laitevalmistajat, joten pienyrityksen on vaikea tarjota suoraan.",
+"pienyritys": "iso",
+"selko": "LUT-yliopisto hankkii WD-XRF-analysaattorin, jolla määritetään alkuaineiden pitoisuuksia kiinteistä ja nestemäisistä näytteistä. Laitteen pitää pystyä mittaamaan sekä kevyitä alkuaineita (B, C, N, O) että raskaampia, ja analysoimaan useita näytteitä automaattisesti peräkkäin. Hankinta on laitehankinta, ei palvelu, eikä kestoa tai aikataulua ilmoitettu."
 },
 "201453": {
 "ala": "Maa-, metsä- ja ympäristötyöt",
@@ -6542,14 +6542,14 @@
 "pienyritys": "ehka",
 "selko": "Lappeenrannan kaupunki hankkii leikkivälineitä puitesopimuksella 1.4.2027–31.3.2028, ja sopimukseen on mahdollisuus yhden vuoden jatkoon. Kilpailutuksen tuloksena valitaan neljä toimittajaa, mutta tilaukset tehdään tarpeen mukaan eikä määriä ole sitoutettu. Kaupunki voi myös kilpailuttaa osan hankinnoista erikseen."
 },
-"201467": {
+"201465": {
 "ala": "Rakentaminen ja korjaus",
 "kunta": "Turku",
 "maakunta": "Varsinais-Suomi",
-"otsikko": "Aikuiskoulutuskeskuksen saneeraus, pääurakka – Turku",
-"perustelu": "Kokonaisurakka, jossa rakennusteknisen urakoitsijan on toimittava pääurakoitsijana ja päätoteuttajana, vaatii yleensä suuren rakennusliikkeen resurssit.",
+"otsikko": "Turun kasvitieteellisen puutarhan lasiurakka, Turku",
+"perustelu": "Kokonaisurakka pääurakoitsijana ja kokonaisvastuu rakennustöistä ja työmaan johdosta vaatii suurta toimijaa, vaikka lasitöiden osa-alueita voisi mahdollisesti tarjota aliurakkana.",
 "pienyritys": "iso",
-"selko": "Turun Aikuiskoulutussäätiö hakee pääurakoitsijaa Kärsämäentie 11:n aikuiskoulutuskeskuksen saneeraukseen. Urakka kattaa rakennus- ja talotekniset työt täysin valmiiksi asti, ja urakkamuotona on kokonaisurakka. Aikataulua tai kestoa ei ilmoituksessa ole kerrottu, ja arvioitua arvoa ei ole ilmoitettu."
+"selko": "Turun yliopiston kasvitieteellisen puutarhan lasitukset uusitaan Ruissalossa, Turussa (Ruissalon puistotie 215). Urakka on kokonaisurakka, joka sisältää kokoelmakasvihuoneiden noin 1 035 ikkunan (noin 1 740 m²) ja tutkimuskasvihuoneen lasitukset sekä työmaan johdon. Työt on tarkoitus aloittaa huhtikuussa 2027 ja saada valmiiksi lokakuuhun 2027 mennessä; kohde on käytössä työn aikana, joten työt suunnitellaan niin, ettei kävijöiden liikkuminen vaarannu."
 },
 "201475": {
 "ala": "Rakentaminen ja korjaus",
@@ -6578,6 +6578,15 @@
 "pienyritys": "ehka",
 "selko": "Lahden kaupunki hakee toimittajaa suunnittelemaan ja toteuttamaan Launeen Perhepuiston sisäänkäyntiin uniikin, kauas näkyvän leikkivälineen. Tavoitteena on puiston tunnistettava maamerkki ja kohtaamispaikka, ja tärkeintä on visuaalinen laatu ja elämyksellisyys. Hankinta on ST-urakka eli suunnittelu ja toteutus yhdessä. Kestoa tai aikataulua ei ilmoituksessa mainita."
 },
+"201480": {
+"ala": "Kalusteet ja tarvikkeet",
+"kunta": "Vantaa",
+"maakunta": "Uusimaa",
+"otsikko": "Suun terveydenhuollon kaapistot ja röntgenlaitteet, Vantaa ja Kerava",
+"perustelu": "Kaapistojen osa-alueeseen voi osallistua pienempikin toimittaja, mutta röntgenlaitteet ja kokonaisarvo noin 900 000–1,1 milj. euroa voivat olla liian suuria pienelle yritykselle.",
+"pienyritys": "ehka",
+"selko": "Vantaan ja Keravan hyvinvointialue hankkii suun terveydenhuollon kaapistoja ja röntgenlaitteita hammashoitohuoneisiin. Hankinta on jaettu kahteen osaan: kaapistoihin ja röntgenlaitteisiin, ja tarjouksen voi tehdä kumpaankin tai molempiin. Hankinta toteutetaan puitejärjestelynä neljän vuoden sopimuskaudelle, ja yksittäiset tilaukset kilpailutetaan myöhemmin valituille toimittajille."
+},
 "201487": {
 "ala": "Muut",
 "kunta": "Seinäjoki",
@@ -6605,6 +6614,42 @@
 "pienyritys": "iso",
 "selko": "Luksian Ojakkalantie 2 -kiinteistön rakennusosassa A puretaan kolme vanhaa ilmanvaihtokoneikkoa katolla sijaitsevasta konehuoneesta ja tilalle asennetaan uudet koneet. Työ tehdään toukokuun 2027 alun ja heinäkuun 2027 lopun välisenä aikana."
 },
+"201491": {
+"ala": "Sosiaali- ja terveyspalvelut",
+"kunta": "Kerava",
+"maakunta": "Uusimaa",
+"otsikko": "Yksityisten päiväkotien esiopetuspalvelut, Kerava",
+"perustelu": "Sopii yksityisille päiväkodeille, jotka voivat tuottaa esiopetusta paikallisesti, mutta vaatii sitoutumista neljän vuoden järjestelmään ja kattavan hakemuksen laatimista.",
+"pienyritys": "ehka",
+"selko": "Keravan kaupunki hankkii esiopetusta yksityisistä päiväkodeista ja perustaa dynaamisen hankintajärjestelmän, johon yksityiset palveluntuottajat voivat hakeutua. Ennakoitu arvo on noin 1,5 miljoonaa euroa neljälle vuodelle, mutta kaupunki ei sitoudu tiettyyn määrään. Hakemus tehdään suomeksi ja se on sitova."
+},
+"201492": {
+"ala": "Koulutus ja kulttuuri",
+"kunta": "Oulu",
+"maakunta": "Pohjois-Pohjanmaa",
+"otsikko": "Osaamisseteliin liittyvien palvelujen toimittajarekisteri, Oulun seutu",
+"perustelu": "Rekisteriin voi liittyä ilman kiinteitä hankintamääriä ja palvelut jaetaan valikoimaan, joten pienet koulutus- ja valmennusyritykset voivat tarjota palveluja.",
+"pienyritys": "sopii",
+"selko": "Business Oulu hankkii koulutus-, valmennus- ja kehittämispalveluja työnhakijoille osaamissetelin kautta Oulun seudulla. Palvelut liittyvät erityisesti ICT- ja teollisuusalan työllistymiseen, osaamisen kehittämiseen ja yrittäjyyteen. Kyseessä on dynaaminen toimittajarekisteri, joka on voimassa 31.12.2036 asti, ja siihen voi hakea mukaan Tarjouspalvelu.fi-portaalissa."
+},
+"201493": {
+"ala": "Maa-, metsä- ja ympäristötyöt",
+"kunta": "",
+"maakunta": "",
+"otsikko": "VMI-koealojen maastomittaukset, kuusi osa-aluetta, Suomi",
+"perustelu": "Osa-alueita on kuusi ja jokaiseen valitaan yksi toimittaja, mikä voi mahdollistaa pienen metsäalan yrityksen osallistumisen alueellisesti, mutta maastomittaukset ja koko hankinnan arvo (500 000 €) voivat vaatia suurta resurssia tai kokemusta.",
+"pienyritys": "ehka",
+"selko": "Luonnonvarakeskus hankkii metsien valtakunnan inventoinnin (VMI) koealojen maastomittauksia. Työ on jaettu kuuteen osa-alueeseen, ja jokaiseen valitaan yksi palveluntuottaja, joka mittaa sovitun määrän koealoja. Tarkat koealamäärät, kartat ja aikataulu löytyvät tarjouspyynnön liitteistä 1 ja 2."
+},
+"201495": {
+"ala": "Kalusteet ja tarvikkeet",
+"kunta": "",
+"maakunta": "Varsinais-Suomi",
+"otsikko": "Astianpesukoneiden hankinta, Varsinais-Suomen hyvinvointialue",
+"perustelu": "Laitteiden hankinta laajalle hyvinvointialueelle näyttää vaativan suurta toimittajaa, eikä ilmoituksessa mainita osiin jakoa tai paikallista toimitusta.",
+"pienyritys": "iso",
+"selko": "Varsinais-Suomen hyvinvointialue hankkii astianpesukoneita tarjouspyynnön ja sen liitteiden mukaisesti. Ilmoituksessa on erillinen kohta A01 Astianpesukone +85°C. Kestoa, aikataulua ja arvoa ei ilmoitettu."
+},
 "201498": {
 "ala": "Maa-, metsä- ja ympäristötyöt",
 "kunta": "Uusikaupunki",
@@ -6613,6 +6658,42 @@
 "perustelu": "Työ on paikallinen ja selkeästi rajattu, mutta metsäsuunnittelu vaatii metsäalan asiantuntemusta ja kokonaisuus on laaja, joten pienen yrityksen on arvioitava omat resurssinsa.",
 "pienyritys": "ehka",
 "selko": "Uudenkaupungin kaupunki hakee toimittajaa laatimaan uuden metsäsuunnitelman kaupungin noin 2200 hehtaarin metsäomaisuudelle vuosille 2028–2037. Suunnitelman luonnos on valmis 30.11.2027 ja hyväksyttävä valmis 31.1.2028 mennessä."
+},
+"201501": {
+"ala": "Kalusteet ja tarvikkeet",
+"kunta": "Turku",
+"maakunta": "Varsinais-Suomi",
+"otsikko": "Museokokoelmien säilytyslaatikot ja pakkausmateriaalit, Turku",
+"perustelu": "Hankinta on jaettu seitsemään osa-alueeseen ja samaan osa-alueeseen valitaan vain yksi toimittaja, mikä mahdollistaa pienenkin toimijan osallistumisen erityisesti yksittäisiin tuoteryhmiin.",
+"pienyritys": "sopii",
+"selko": "Turun kaupunki hankkii säilytyslaatikoita ja pakkausmateriaaleja Turun kaupunginmuseon ja WAM nykytaiteen museon kokoelmiin. Materiaaleja tarvitaan kokoelmien muuttoon vuonna 2029 valmistuvaan kokoelmakeskukseen. Sopimus alkaa arviolta 1.2.2027 ja kestää 31.1.2029 asti, optiolla jatkettavissa kahdella vuodella. Hankinta on jaettu seitsemään osa-alueeseen, ja jokaiseen valitaan yksi toimittaja."
+},
+"201505": {
+"ala": "Kalusteet ja tarvikkeet",
+"kunta": "Vantaa",
+"maakunta": "Uusimaa",
+"otsikko": "Lukitustuotteiden ja lukitusalan palveluiden hankinta, Vantaa",
+"perustelu": "Yksi sopimustoimittaja kattaa koko kaupungin kiinteistöt ja lisäksi Vantti Oy:n, mikä vaatii laajaa toimitus- ja palvelukapasiteettia.",
+"pienyritys": "iso",
+"selko": "Vantaan kaupunki hankkii kiinteistöihinsä mekaanisia ja elektronisia lukitustuotteita sekä sarjoitus-, lukitus-, korjaus- ja huoltopalveluita. Kilpailutuksella valitaan yksi sopimustoimittaja kahdeksi vuodeksi, ja sopimusta voi jatkaa kahdella yhden vuoden optiolla. Sopimuksen kautta voivat tilata kaikki kaupungin toimialat."
+},
+"201506": {
+"ala": "Sosiaali- ja terveyspalvelut",
+"kunta": "",
+"maakunta": "Uusimaa",
+"otsikko": "Suuret kuvantamislaitteet 2027–2035 DPS – HUS-yhtymä",
+"perustelu": "Laitteet ovat kalliita erikoislaitteita ja järjestelmän arvo on suuri, joten tarjoaminen vaatii suuren ja vahvan toimijan.",
+"pienyritys": "iso",
+"selko": "HUS perustaa dynaamisen hankintajärjestelmän suurten kuvantamislaitteiden, kuten magneetti- ja tietokonetomografialaitteiden sekä angiografia- ja fuusiokuvantamislaitteiden, hankkimiseen ja niihin liittyviin tarvikkeisiin. Järjestelmä on voimassa 31.1.2035 asti, ja varsinaiset hankinnat tehdään erillisillä kilpailutuksilla. Arvioitu koko järjestelmän arvo on noin 80 miljoonaa euroa, eikä hankintamääriin sitouduta."
+},
+"201507": {
+"ala": "Sosiaali- ja terveyspalvelut",
+"kunta": "",
+"maakunta": "Uusimaa",
+"otsikko": "Perusterveydenhuollon apuvälineiden dynaaminen hankintajärjestelmä, Länsi-Uusimaa",
+"perustelu": "Järjestelmään voi hakeutua pienempikin toimittaja yhdellä tai useammalla osa-alueella, mutta 15 miljoonan euron kokonaisarvo ja laaja valikoima viittaavat isompiin toimijoihin.",
+"pienyritys": "ehka",
+"selko": "Länsi-Uudenmaan hyvinvointialue hakee toimittajia dynaamiseen hankintajärjestelmään, josta ostetaan perusterveydenhuollon apuvälineitä, niihin liittyviä tarvikkeita ja huolto- ja korjauspalveluja. Järjestelmä on toistaiseksi voimassa oleva, ja yksittäiset hankinnat kilpaillaan järjestelmän sisällä. Ennakoitu arvo on 15 miljoonaa euroa neljälle vuodelle, eikä alueen määrää tilattavia määriä ole sitoutettu."
 },
 "201509": {
 "ala": "Konsultointi ja asiantuntijat",
@@ -6632,6 +6713,24 @@
 "pienyritys": "iso",
 "selko": "Tervolan kunta hankkii kaukolämpölinjan rakennustyön. Työhön kuuluu noin 140 metrin pituinen DN150-runkolinja uudelta lämpölaitokselta Itäpuolentien länsipuolelle sekä noin 6 metrin pituinen uusittava osuus pohjoiseen lähtevästä DN100-haarasta. Mukana on myös noin 26 metrin tunkattava suojaputki ja noin 26 metrin varausputki sähkökaapelille."
 },
+"201511": {
+"ala": "Kalusteet ja tarvikkeet",
+"kunta": "Helsinki",
+"maakunta": "Uusimaa",
+"otsikko": "Työkalu- ja tarviketoimitukset sekä hyllytys, puitejärjestely (8 osa-aluetta)",
+"perustelu": "Jaettu kahdeksaan osa-alueeseen, joista osaan pieni paikallinen toimittaja voi tarjota, ja puitejärjestely mahdollistaa useita toimittajia.",
+"pienyritys": "sopii",
+"selko": "Pääkaupunkiseudun Kaupunkiliikenne ja HKL hankkivat puitejärjestelyllä työkaluja ja tarvikkeita, kuten kiinnitystarvikkeita, työturvallisuustuotteita, käsityökaluja, kemikaaleja, sähkötarvikkeita, siivousvälineitä, sähkötyökaluja ja kiinteistöhuollon tarvikkeita. Mahdollisia hyllytyspalveluita on myös mukana. Sopimuksen kesto ja toimitusaikataulu eivät selviä ilmoituksesta."
+},
+"201512": {
+"ala": "Muut",
+"kunta": "",
+"maakunta": "",
+"otsikko": "Palveluhankinta, arvioitu arvo 800 000 €",
+"perustelu": "Sopivuus on epäselvä, koska ilmoituksesta puuttuvat palvelun sisältö ja sijainti; arvo viittaa kuitenkin laajempaan hankintaan, joten osallistuminen vaatii tarkempia tietoja.",
+"pienyritys": "ehka",
+"selko": "Hankintayksikkö hankkii palveluja arviolta 800 000 euron arvosta. Ilmoituksessa ei ole tarkempaa kuvausta palvelun sisällöstä, paikasta tai aikataulusta."
+},
 "201513": {
 "ala": "Muut",
 "kunta": "",
@@ -6640,6 +6739,15 @@
 "perustelu": "Sisältöä ei ole kuvattu, joten pienyrityksen sopivuutta ei voi arvioida luotettavasti; arvo on kuitenkin kohtuullinen ja voi sopia pienelle toimijalle.",
 "pienyritys": "ehka",
 "selko": "Hankinnassa ostetaan palveluja (lajina palvelut), arvioitu arvo on noin 95 000 euroa. Ilmoituksessa ei ole kuvausta, tarkempaa sisältöä, aikataulua tai kestoa."
+},
+"201514": {
+"ala": "Muut",
+"kunta": "",
+"maakunta": "",
+"otsikko": "Tarvikehankinta, arvioitu arvo 935 000 €",
+"perustelu": "Arvioitu arvo on suuri eikä ilmoituksesta selviä, onko kyse osista tai paikallisesta toimituksesta.",
+"pienyritys": "iso",
+"selko": "Hankinnassa ostetaan tarvikkeita, ilmoituksessa ei ole tarkempaa kuvausta. Arvioitu arvo on 935 000 euroa. Kohde, toimitusaika ja kesto eivät selviä ilmoituksesta."
 },
 "201516": {
 "ala": "Konsultointi ja asiantuntijat",
@@ -6668,14 +6776,32 @@
 "pienyritys": "sopii",
 "selko": "Ainiovaaran Kiinteistöt Oy hakee siivoajaa kuuteen Ylitornion keskustaajaman kiinteistöön, joissa siivotaan rivi- ja kerrostalojen yhteistiloja, kuten eteisiä, wc-tiloja, pesutupia, saunatiloja, rappukäytäviä ja varastoja. Siivous tehdään kerran viikossa. Sopimus on voimassa 1.2.2027–31.12.2029."
 },
-"201525": {
-"ala": "Ajoneuvot ja koneet",
-"kunta": "Vaasa",
-"maakunta": "Pohjanmaa",
-"otsikko": "Kaksi videotulostaulua Lemonsoft-stadionille, Vaasa",
-"perustelu": "Kansainvälisen tason videotulostaulujen toimittaminen ja asentaminen stadionrakenteisiin vaatii todennäköisesti suuren toimijan kokemusta ja resursseja.",
+"201519": {
+"ala": "Kuljetus ja logistiikka",
+"kunta": "Turku",
+"maakunta": "Varsinais-Suomi",
+"otsikko": "Joukkoliikenteen linjaliikennöinti Turussa, 23 linjaa (kohteet 1–4)",
+"perustelu": "Linjaliikennöinti vaatii bussikalustoa, kuljettajia ja aikataulutettua suorituskykyä, ja kohteet ovat laajoja, joten työ sopii pääosin suurille liikennöitsijöille.",
 "pienyritys": "iso",
-"selko": "Vaasan kaupungin liikuntapalvelut hankkii kaksi uutta videotulostaulua Lemonsoft-stadionille Vaasaan. Taulut kiinnitetään stadionin rakenteisiin, ja niiden täytyy täyttää kansainvälisen tason vaatimukset, koska stadionilla järjestetään vuonna 2027 alle 17-vuotiaiden tyttöjen jalkapallon EM-lopputurnaus. Aikataulu ja tarkempi kuvaus löytyvät tarjouspyynnön liitteistä."
+"selko": "Turun kaupunki hakee bussiliikennöitsijää hoitamaan seudullisen joukkoliikenteen linjat 201, 206, 301–303, 401, 402, L1–L7, N2, N4, N5, N14, R1, R2 ja V1–V5. Hankinta on jaettu neljään kohteeseen, ja kustakin valitaan yksi toimittaja. Sopimuskausi on 1.7.2027–30.6.2028."
+},
+"201523": {
+"ala": "Sosiaali- ja terveyspalvelut",
+"kunta": "",
+"maakunta": "Uusimaa",
+"otsikko": "Opioidikorvaushoidon palvelut, Länsi-Uusimaa",
+"perustelu": "Laaja, 12 miljoonan euron palvelukokonaisuus, jossa tarjous on jätettävä kaikkiin osa-alueisiin, vaatii todennäköisesti suuren toimijan.",
+"pienyritys": "iso",
+"selko": "Länsi-Uudenmaan hyvinvointialue hankkii opioidikorvaushoidon palveluja hoitoa tarvitseville asiakkaille. Hankinta on jaettu neljään osa-alueeseen (perustaso, laajennettu taso, lääkehoidon päättymisen jälkeinen psykososiaalinen hoito sekä viikonloppu- ja arkipyhälääkejako), ja lisäksi on optio aloitusvaiheesta. Tarjous pitää jättää jokaiselle osa-alueelle, osatarjouksia ei hyväksytä. Tarkat aikataulut ja kesto eivät selviä ilmoituksesta."
+},
+"201524": {
+"ala": "Konsultointi ja asiantuntijat",
+"kunta": "",
+"maakunta": "",
+"otsikko": "Suunnittelun tukipalvelut 2027–2029, valtakunnallinen puitejärjestely",
+"perustelu": "Palvelualueet ovat erikoistuneita ja arvo suuri, mutta usean toimittajan puitejärjestely ja yksittäisille alueille tarjoaminen voivat mahdollistaa pienen erikoistuneen yrityksen osallistumisen.",
+"pienyritys": "ehka",
+"selko": "Senaatti-kiinteistöt hankkii valtakunnallisesti suunnittelun tukipalveluita vuosille 2027–2029 usean toimittajan puitejärjestelynä. Palveluita ovat tietomallikoordinointi, inventointimallinnus, rakennusmittaus ja pohjatutkimus, ja tarjouksen voi jättää yhdelle tai useammalle alueelle. Kokonaisarvo on enintään 8 000 000 euroa (alv 0 %), eikä tilaaja takaa tiettyjä hankintamääriä."
 },
 "201526": {
 "ala": "Ajoneuvot ja koneet",
@@ -6685,6 +6811,24 @@
 "perustelu": "Lyhytaikainen autonvuokraus alueella voi sopia paikalliselle yritykselle, mutta kansallisen kynnysarvon ylittävä kilpailutus ja laaja toiminta-alue voivat vaatia suuremman toimijan.",
 "pienyritys": "ehka",
 "selko": "LapIT Oy kilpailuttaa lyhytaikaisia henkilö- ja pakettiautojen vuokrauspalveluita. Vuokraukset tehdään Pohjois-Suomen ja Pohjois-Pohjanmaan alueella. Sopimuskausi on kaksi vuotta, ja tilaajalla on mahdollisuus jatkaa sitä yhdellä kahden vuoden optiokaudella."
+},
+"201527": {
+"ala": "Rakentaminen ja korjaus",
+"kunta": "",
+"maakunta": "Uusimaa",
+"otsikko": "Rakennustyöt, sijainti Uusimaa (FI1B1)",
+"perustelu": "Kuvaus ja arvo puuttuvat, joten pienyrityksen sopivuutta ei voi arvioida luotettavasti.",
+"pienyritys": "ehka",
+"selko": "Julkinen rakennustyö-hankinta, tarkempi kuvaus puuttuu ilmoituksesta. Työn sijainti on Uudenmaan alueella. Arvioitu arvo ja aikataulu eivät selviä."
+},
+"201529": {
+"ala": "Ruoka ja ateriapalvelut",
+"kunta": "Nauvo",
+"maakunta": "Varsinais-Suomi",
+"otsikko": "Nauvon vierasvenesataman käyttöoikeussopimus 2027–2036 (Paraisten kaupunki)",
+"perustelu": "Yksi paikallinen kohde, jossa yrittäjä pyörittää omaa liiketoimintaa (satamapalvelut ja kahvila/ravintola) käyttöoikeussopimuksella, joten pienelle yritykselle voi olla sopiva, vaikka sopimus onkin pitkä ja vaatii toimintavarmuutta.",
+"pienyritys": "sopii",
+"selko": "Paraisten kaupunki etsii yrittäjää hoitamaan Nauvon vierasvenesataman toimintoja ja pyörittämään sen ravintola- ja kahvilapalveluja. Sopimus alkaa vuonna 2027 ja on voimassa vuoteen 2036, ja siihen on mahdollisuus viiden vuoden jatkoon (2037–2041). Yrittäjä saa käyttöönsä satama-alueen rakennukset ja varusteet vastineeksi käyttöoikeusmaksusta, ja hän vastaa alueen hoidosta ja ylläpidosta."
 },
 "201534": {
 "ala": "Konsultointi ja asiantuntijat",
@@ -6704,6 +6848,42 @@
 "pienyritys": "ehka",
 "selko": "Oulun yliopisto hankkii uuteen Mercedes-Benz Sprinter -autoon erikoiskalustuksen tietoliikenteen kenttämittauksia varten. Kalustukseen kuuluvat työpisteet, mittauslaitteistot ja yhdeksän metrin korkea teleskooppiradiomasto. Enimmäishinta on 125 000 euroa ilman arvonlisäveroa."
 },
+"201536": {
+"ala": "Sosiaali- ja terveyspalvelut",
+"kunta": "",
+"maakunta": "Uusimaa",
+"otsikko": "Vammaisten asumispalvelut, Länsi-Uusimaa (6 osa-aluetta)",
+"perustelu": "Osa-alueita ja palveluluokkia on paljon ja vaatimukset ovat laajoja, mutta yksittäinen pieni palveluyksikkö voi tarjota yhden palveluluokan tai osa-alueen.",
+"pienyritys": "ehka",
+"selko": "Länsi-Uudenmaan hyvinvointialue hankkii asumispalveluita vammaisille henkilöille: tuettua asumista omassa kodissa, yhteisöllistä asumista, ympärivuorokautista asumisen tukea, vaativaa asumisen tukea, lyhytaikaista huolenpitoa ja lasten asumisen tukea. Hankinta on jaettu kuuteen osa-alueeseen, ja yritys voi tarjota yhteen tai useampaan osa-alueeseen. Aikataulua tai sopimuksen kestoa ei ilmoituksessa kerrota."
+},
+"201538": {
+"ala": "Rakentaminen ja korjaus",
+"kunta": "Seinäjoki",
+"maakunta": "Etelä-Pohjanmaa",
+"otsikko": "Seinäjoki: viherrakentamisen tuntityöt puitejärjestelyllä 2027–2030",
+"perustelu": "Tuntityöt tilataan tarpeen mukaan ilman urakkatarjousta, mikä mahdollistaa paikallisen pienyrityksen osallistumisen.",
+"pienyritys": "sopii",
+"selko": "Seinäjoen kaupunki hankkii viherrakentamisen tuntitöitä, kuten istutusta, kiveys- ja laatoitustöitä, leikkivälineiden asennusta ja puistoraittien rakentamista. Työt tilataan tarpeen mukaan, eikä kaupunki sitoudu tiettyihin määriin. Sopimus on voimassa 1.4.2027–31.3.2030, ja siihen on mahdollisuus kahden vuoden jatkoon."
+},
+"201539": {
+"ala": "Kuljetus ja logistiikka",
+"kunta": "Hämeenlinna",
+"maakunta": "Kanta-Häme",
+"otsikko": "Joukkoliikennelinjat 5 ja 5A, Hämeenlinna",
+"perustelu": "Vuosittainen arvo noin 1,2 miljoonaa euroa ja linja-autoliikenne reiteillä vaativat käytännössä suuren liikennöitsijän kalustoa ja henkilöstöä, vaikka hankintaa ei ole jaettu osiin.",
+"pienyritys": "iso",
+"selko": "Hämeenlinnan kaupunki hakee yhtä sopimuskumppania linja-autoliikenteeseen kaupunkireiteillä 5 ja 5A (Parola, Katinala, Tiiriö, Hämeenlinna, Harviala, Turenki). Hankinnan ennakoitu arvo on noin 1,2 miljoonaa euroa vuodessa ilman arvonlisäveroa. Aikataulua tai sopimuskestoa ei ilmoituksessa mainita."
+},
+"201540": {
+"ala": "Sähkö, LVI ja talotekniikka",
+"kunta": "Helsinki",
+"maakunta": "Uusimaa",
+"otsikko": "AV-järjestelmä ja asennus, Taideyliopisto Sörnäinen (Helsinki)",
+"perustelu": "Yksittäinen tilahanke, joka voi sopia paikalliselle AV- tai sähköasentajalle, mutta 450 000 euron arvo ja laajuus (laitteet ja asennus) saattavat vaatia suuremman toimijan tai yhteistarjousta.",
+"pienyritys": "ehka",
+"selko": "Taideyliopisto hankkii kokonaisen AV-järjestelmän asennustöineen Sörnäisten kampuksen Kookos-kiinteistön Tori-tilaan. Järjestelmän tarkat vaatimukset ovat tarjouspyynnön liitteissä, ja tarjouksen on vastattava niitä. Aikataulua ei ilmoituksessa mainita."
+},
 "201543": {
 "ala": "Rakentaminen ja korjaus",
 "kunta": "Espoo",
@@ -6721,6 +6901,132 @@
 "perustelu": "Noin 4,3 km pituinen tiehanke maakaapeleineen ja pylväsjalustoineen vaatii yleensä suuren rakennusurakoitsijan kalustoa ja henkilöstöä.",
 "pienyritys": "iso",
 "selko": "Haapajärven kaupunki hankkii yhteystien rakentamisen Pysäysperän ja Ouluntien teollisuusalueen välille, pituudeltaan noin 4,3 km. Asfaltointi ja kevyenliikenteen väylä eivät kuulu urakkaan, mutta maakaapelit ja pylväsjalustat asennuksineen kuuluvat. Hankkeen arvioitua arvoa tai aikataulua ei ole ilmoitettu."
+},
+"201547": {
+"ala": "Kalusteet ja tarvikkeet",
+"kunta": "Suomussalmi",
+"maakunta": "Kainuu",
+"otsikko": "Esitystekniikan leasing-hankinta, Suomussalmen kunta",
+"perustelu": "Hankinta on EU-kynnysarvon ylittävä (500 000 euroa), kattaa kaksi kohdetta ja vaatii leasing-rahoitusta sekä pitkäaikaista tukea, mikä viittaa suuremman toimijan tarpeeseen. Pieni yritys voisi kuitenkin tarjota alihankintana esimerkiksi asennuksessa tai koulutuksessa.",
+"pienyritys": "iso",
+"selko": "Suomussalmen kunta hankkii esitystekniikkalaitteet ja -järjestelmät leasing-sopimuksella Ruukinkankaan yhtenäiskoulusta sekä virastotalon kokoushuoneista. Mukana ovat myös asennus, koulutus ja tuki. Sopimus on määräaikainen 48 kuukautta, ja tilaaja voi jatkaa sitä 12 kuukaudella."
+},
+"201548": {
+"ala": "Rakentaminen ja korjaus",
+"kunta": "Kirkkonummi",
+"maakunta": "Uusimaa",
+"otsikko": "Tallinmäen katujen ja puistonrakennuksen saneeraus, Kirkkonummi",
+"perustelu": "Kyseessä on paikallinen katu- ja puistourakka, mutta laajuus ja kunnallistekniikan vaatimukset voivat rajata mukaan vain suurempia rakennusliikkeitä, ja arvo on jätetty ilmoittamatta.",
+"pienyritys": "ehka",
+"selko": "Kirkkonummen kunta hakee urakoitsijaa Tallinmäen alueen katujen, yleisten alueiden ja kunnallistekniikan saneeraukseen Kirkkonummen keskustassa. Töihin kuuluu myös uuden Rovastinpuiston rakentaminen. Aikataulua ja arvoa ei ilmoituksessa ole mainittu."
+},
+"201549": {
+"ala": "Kuljetus ja logistiikka",
+"kunta": "Kirkkonummi",
+"maakunta": "Uusimaa",
+"otsikko": "Siirtolavakuljetukset Jorvaksen ja Ämmässuon Sortti-asemille 2027–2029",
+"perustelu": "Kuljetustyö on paikallista, mutta sopimus kattaa kaksi asemaa ja vaatii arki- ja viikonlopputyötä, mikä voi edellyttää suurempaa kalustoa ja resursseja.",
+"pienyritys": "ehka",
+"selko": "HSY hakee toimittajaa kuljettamaan jätelavoja Jorvaksen (Kirkkonummi) ja Ämmässuon (Espoo) Sortti-asemilta. Tyhjät lavat tuodaan takaisin asemille. Työtä tehdään arkisin ja tarvittaessa viikonloppuisin, sopimuskausi on 2027–2029."
+},
+"201550": {
+"ala": "Markkinointi ja viestintä",
+"kunta": "",
+"maakunta": "Uusimaa",
+"otsikko": "Markkinointi- ja viestintäpalvelut THL:lle, materiaalituotanto ja kampanjat",
+"perustelu": "Arvioitu arvo on 3,6 miljoonaa euroa ja vaatii laajaa kampanja- ja kieliversiointiosaamista, joten suuren toimijan on todennäköisemmin mahdollista tarjota.",
+"pienyritys": "iso",
+"selko": "Terveyden ja hyvinvoinnin laitos (THL) hankkii markkinointi- ja viestintäpalveluja: pienempien kampanjoiden suunnittelua ja toteutusta, monikanavaista materiaalituotantoa, taittotöitä sekä infografiikoita. Sopimuskausi on 3 vuotta alkaen 1.3.2027, ja sitä voi jatkaa enintään 3 vuodella. Toimeksiannot tilataan erikseen, eikä määrää ole taattu."
+},
+"201551": {
+"ala": "Konsultointi ja asiantuntijat",
+"kunta": "Teuva",
+"maakunta": "Etelä-Pohjanmaa",
+"otsikko": "Teuvan kunta: suunnittelupalveluiden puitejärjestely, 8 osa-aluetta",
+"perustelu": "Osa-alueet ovat erikoistuneita ja useita toimittajia valitaan, mikä mahdollistaa pienelle suunnittelutoimistolle tarjoamisen yhdellä osa-alueella, mutta EU-kynnysarvon ylittävä kokonaisuus ja talotekniikan ja vaativien hankkeiden osa-alueet voivat vaatia suurempaa toimijaa.",
+"pienyritys": "ehka",
+"selko": "Teuvan kunta hankkii suunnittelupalveluita kahdeksalla osa-alueella, esim. korjaus-, arkkitehti-, rakenne-, akustiikka-, talotekniikka- ja energiasuunnittelu. Hankinnassa valitaan yhteensä 28 toimittajaa puitejärjestelyyn, ja puitejärjestely on voimassa enintään neljä vuotta. Ensimmäiset suunnittelutyöt alkavat arviolta vuoden 2027 alkuvuonna."
+},
+"201553": {
+"ala": "Rakentaminen ja korjaus",
+"kunta": "Espoo",
+"maakunta": "Uusimaa",
+"otsikko": "Kerrostalon kokonaisurakka Malleniuksenkuja 1, Espoo",
+"perustelu": "Kokonaisurakka 153 asunnon kerrostalolle vaatii suuren rakennusliikkeen kykyjä ja taloudellista kapasiteettia, joten pienelle yritykselle sopii vain alihankkijana.",
+"pienyritys": "iso",
+"selko": "Espoon Asunnot Oy hakee kokonaisurakoitsijaa rakentamaan 153 asunnon vuokrakerrostalon ja piha-alueet Espoon Finnooseen (Kaitaa). Talo on 6–13-kerroksinen betonirunkoinen rakennus, ja urakka sisältää rakenne-, LVI-, sähkö- ja automaatiotyöt. Rakennustyöt on tarkoitus aloittaa maalis–huhtikuussa 2027."
+},
+"201554": {
+"ala": "Rakentaminen ja korjaus",
+"kunta": "Vantaa",
+"maakunta": "Uusimaa",
+"otsikko": "Kerrostalon peruskorjaus ja piharakennuksen purku, Vantaa",
+"perustelu": "Kokonaisurakka kahdelle kerrostalolle, 58 asunnolle, sisältäen LVIS-uusinnan ja yläpohjien laajan uusimisen, vaatii todennäköisesti suuren rakennusliikkeen, vaikka aliurakointi on mahdollista.",
+"pienyritys": "iso",
+"selko": "VAV Asunnot Oy hakee kokonaisurakoitsijaa kahden vuonna 1980 valmistuneen 5-kerroksisen kerrostalon peruskorjaukseen Vantaan Hakunilassa. Työhön kuuluvat väliseinien, ulkoseinien ulkokuoren ja eristeiden purku, kalusteiden ja LVIS-tekniikan uusiminen, yläpohjien laaja uusiminen sekä piharakennuksen purku ja uudelleenrakentaminen. Tarjouskilpailu on joulukuusta 2026 tammikuuhun 2027 ja hankintapäätös helmikuussa 2027."
+},
+"201555": {
+"ala": "Rakentaminen ja korjaus",
+"kunta": "Rovaniemi",
+"maakunta": "Lappi",
+"otsikko": "Kiinteistöjen huoltokorjaukset, Rovaniemi (4 osa-aluetta)",
+"perustelu": "Osa-alueiden jako ja puitejärjestely mahdollistavat paikallisen pienyrityksen tarjoamisen yhdelle tai useammalle osa-alueelle.",
+"pienyritys": "sopii",
+"selko": "Rovaniemen kaupunki hakee toimittajia kiinteistöjen huoltokorjauksiin Rovaniemen alueella: rakennustyöt, maanrakennus, lasitus sekä ulko- ja sisäpintojen puhallus ja maalinpoisto. Hankinta on jaettu neljään osa-alueeseen, ja jokaiseen valitaan puitejärjestelyn toimittajat. Sopimus on voimassa 28.2.2031 asti, eikä optiokausia ole."
+},
+"201567": {
+"ala": "Ajoneuvot ja koneet",
+"kunta": "Vaasa",
+"maakunta": "Pohjanmaa",
+"otsikko": "Kaksi videotulostaulua Lemonsoft-stadionille, Vaasa",
+"perustelu": "Kansainvälisten vaatimusten täyttävät videotulostaulut vaativat todennäköisesti erikoistoimittajan, ja ilmoitus on tarjouspyyntö laitteistosta, jonka asennus rakenteisiin on vaativa.",
+"pienyritys": "iso",
+"selko": "Vaasan kaupungin liikuntapalvelut hankkii kaksi uutta videotulostaulua Lemonsoft-stadionille Vaasaan. Taulut kiinnitetään stadionin rakenteisiin ja niiden täytyy täyttää kansainväliset vaatimukset, sillä Vaasassa järjestetään vuonna 2027 alle 17-vuotiaiden tyttöjen jalkapallon EM-lopputurnaus. Aikataulu ja kesto eivät selviä ilmoituksesta."
+},
+"201574": {
+"ala": "Rakentaminen ja korjaus",
+"kunta": "Turku",
+"maakunta": "Varsinais-Suomi",
+"otsikko": "Aikuiskoulutuskeskuksen saneeraus, pääurakka, Turku",
+"perustelu": "Kokonaisurakka, jossa rakennusteknisen urakoitsijan on toimittava pääurakoitsijana ja päätoteuttajana, vaatii yleensä suuren rakennusliikkeen resursseja ja kokemusta.",
+"pienyritys": "iso",
+"selko": "Turun Aikuiskoulutussäätiö etsii pääurakoitsijaa Kärsämäentie 11:ssä Turussa sijaitsevan aikuiskoulutuskeskuksen saneeraukseen. Urakka sisältää rakennus- ja talotekniset työt valmiiksi asti, kokonaisurakkana. Tarjouspyyntöasiakirjat ovat ladattavissa sähköisesti Hilma-ilmoituskanavasta."
+},
+"201588": {
+"ala": "Konsultointi ja asiantuntijat",
+"kunta": "Helsinki",
+"maakunta": "Uusimaa",
+"otsikko": "Staran auditointi- ja tarkastuspalvelut kuormalavahyllyille, nostoapuvälineille ja työkoneille Helsinki",
+"perustelu": "Tarjoukset koskevat koko kokonaisuutta yhdelle toimittajalle eikä osatarjouksia sallita, mikä vaatii laajaa tarkastusresurssia ja tiukkoja määräaikoja, mutta arvo (98 000 €) on pieni ja alue on paikallinen.",
+"pienyritys": "ehka",
+"selko": "Helsingin kaupungin Stara hakee yhtä palveluntarjoajaa tarkastamaan kuormalavahyllyt, nostoapuvälineet, putoamissuojat ja työkoneet sen rakennus- ja varastokohteissa. Sopimus on 1.1.2027–31.12.2028, ja vuodelle 2029 on mahdollisuus jatkaa optiolla. Nostoapuvälineet ja putoamissuojat on tarkastettava vuosittain helmikuun loppuun mennessä ja työkoneet 5 päivän sisällä tilauksesta."
+},
+"201589": {
+"ala": "Rakentaminen ja korjaus",
+"kunta": "Helsinki",
+"maakunta": "Uusimaa",
+"otsikko": "Mannerheiminaukion korjaus, kokonaisurakka Helsingissä",
+"perustelu": "Kokonaisurakka laajoine työmaavastuineen ja kolmiosaisine rahoituksineen vaatii suuren pääurakoitsijan, eikä pieni yritys yksin pysty tarjoamaan sitä.",
+"pienyritys": "iso",
+"selko": "Helsingin kaupunki hankkii Mannerheiminaukion korjaustyöt kokonaisurakkana, ja pääurakoitsija vastaa koko työmaasta. Työt tehdään kolmessa osassa kaupungin, Ilmarisen ja Senaatti-kiinteistöjen tarpeisiin, ja Senaatin osuus on optio. Työt pitää olla valmiina ja hyväksytysti tarkastettuina 30.11.2027 mennessä."
+},
+"201598": {
+"ala": "Konsultointi ja asiantuntijat",
+"kunta": "Hämeenlinna",
+"maakunta": "Kanta-Häme",
+"otsikko": "Vesihuoltosuunnitelman laadinta, Hämeenlinnan kaupunki",
+"perustelu": "Vaatii vesihuollon teknistä ja taloudellista asiantuntemusta sekä kolmen kunnan ja tytäryhtiön yhteensovittamista, ja hankinta on laajuudeltaan kansallisen kynnysarvon ylittävä, mikä viittaa suuremman toimijan tarpeeseen.",
+"pienyritys": "iso",
+"selko": "Hämeenlinnan kaupunki hakee palveluntuottajaa vesihuoltosuunnitelman laatimiseen. Suunnitelmassa kuvataan vesihuollon nykytila, kehittämistarpeet ja tulevat ratkaisut sekä päivitetään vesihuoltolaitoksen toiminta-alueet. Hankinta ei ole jaettu osiin, ja mukana ovat myös Hattula ja Akaa sekä HS-vesi. Aikataulua ja arvoa ei ilmoitettu."
+},
+"201600": {
+"ala": "Maa-, metsä- ja ympäristötyöt",
+"kunta": "",
+"maakunta": "",
+"otsikko": "Itämeren ja järvien pohjaeläinnäytteiden poiminta ja määritys 2026–2027",
+"perustelu": "Työ on jaettu hankinta-alueisiin, mikä helpottaa pienemmänkin toimijan osallistumista, mutta näytemäärät ja vaadittu taksonominen osaaminen rajaavat kilpailun pääasiassa erikoistuneisiin ympäristölaboratorioihin.",
+"pienyritys": "ehka",
+"selko": "Lupa- ja valvontavirasto hankkii pohjaeläinnäytteiden poimintaa, lajimääritystä ja tulosten toimittamista ympäristöhallinnon tietojärjestelmään. Työ koskee Itämeren rannikon pehmeitä pohjia ja järvisyvänteitä Suomessa, syksyt 2026 ja 2027 (2027 optiovuosi). Tulokset toimitetaan 31.3.2028 (2026 näytteet) ja 31.12.2028 (2027 näytteet)."
 },
 "20236": {
 "ala": "IT ja ohjelmistot",
@@ -9044,6 +9350,15 @@
 "pienyritys": "ehka",
 "selko": "Metsähallitus perustaa dynaamisen hankintajärjestelmän, johon toimittajat voivat hakea mukaan. Järjestelmään kuuluu moottorikelkkaurien tienylityspaikkojen rakentaminen, kuten lepotasanteet, maa-ainesten kuljetus ja liikennemerkkien asennus. Järjestelmä on voimassa 31.10.2028 asti, ja varsinaiset työt kilpaillaan erikseen myöhemmin."
 },
+"53707": {
+"ala": "Konsultointi ja asiantuntijat",
+"kunta": "Jyväskylä",
+"maakunta": "Keski-Suomi",
+"otsikko": "Krematorion laajennus ja Mäntykankaan kappelin peruskorjaus Jyväskylässä",
+"perustelu": "Suunnittelutehtävät ovat asiantuntijapalveluita, jotka voivat sopia pienelle arkkitehtitoimistolle, mutta kahden kohteen laajuus ja rakennushankkeen vaatimukset voivat rajata tarjoajia suurempiin toimijoihin.",
+"pienyritys": "ehka",
+"selko": "Jyväskylän seurakunta etsii suunnittelijoita kahteen kohteeseen: Jyväskylän krematorion laajennukseen ja Mäntykankaan kappelin peruskorjaukseen. Kummastakin tehdään erillinen sopimus, ja pää- ja arkkitehtisuunnittelu kuuluvat tehtävään. Arvioitua arvoa ja aikataulua ei ole ilmoitettu."
+},
 "54227": {
 "ala": "Muut",
 "kunta": "",
@@ -9701,15 +10016,6 @@
 "pienyritys": "ehka",
 "selko": "Laukaan kunta etsii yksityisiä palveluntuottajia esiopetuksen ostopalveluihin. Palvelu kestää 1.8.2027–31.5.2029 ja se toteutetaan dynaamisen hankintajärjestelmän kautta, jolloin yksittäiset palvelut kilpailutetaan erikseen. Arvioitu vuosittainen arvo on noin 410 000 euroa ilman arvonlisäveroa."
 },
-"59339": {
-"ala": "Rakentaminen ja korjaus",
-"kunta": "Paraisten kaupunki",
-"maakunta": "Varsinais-Suomi",
-"otsikko": "Paraisten asumispalveluyksikkö: uudisrakennus ikääntyneille (KVR-urakka)",
-"perustelu": "KVR-urakka eli suunnittelu ja rakentaminen yhdessä kokonaisuutena vaatii yleensä suurta rakennusliikettä tai konsortiota, vaikka pienempi alihankkija voi osallistua osatöihin.",
-"pienyritys": "iso",
-"selko": "Varsinais-Suomen hyvinvointialue hankkii Paraisilla uudisrakennuksen, joka korvaa nykyisen Koivukodon palveluasumisen. Rakennukseen tulee 45 ympärivuorokautisen palveluasumisen asuntoa ja 15 yhteisöllisen asumisen asuntoa. Hankkeessa tehdään suunnittelu ja rakentaminen (KVR-urakka). Aikataulua ja arvioitua arvoa ilmoituksessa ei ole."
-},
 "59455": {
 "ala": "Kalusteet ja tarvikkeet",
 "kunta": "",
@@ -9970,6 +10276,15 @@
 "perustelu": "Noin 11 miljoonan euron tavarahankinta koko Suomen kattavasti vaatii todennäköisesti suuren toimijan, eikä pienyrittäjä voi kilpailla siinä ilman osiin jakoa tai alihankintaa.",
 "pienyritys": "iso",
 "selko": "Hankintayksikkö ostaa tavaroita koko Suomen alueelle. Ilmoituksessa ei ole kuvausta siitä, mitä tarkalleen ostetaan eikä aikataulua. Arvioitu arvo on noin 11 miljoonaa euroa."
+},
+"61110": {
+"ala": "Rakentaminen ja korjaus",
+"kunta": "",
+"maakunta": "Lappi",
+"otsikko": "Sikalan rakentaminen (välikasvattamo) Heikki Sampolahti",
+"perustelu": "Kokonaisurakka noin 1,08 miljoonan euron arvosta vaatii yleensä suuren rakennusliikkeen, vaikka paikallinen aliurakoitsija voi tarjota osia.",
+"pienyritys": "iso",
+"selko": "Ostetaan kokonaisurakkana sikalan eli välikasvattamon rakentaminen sikataloutta harjoittavalle eläinsuojalle. Arvioitu arvo on noin 1,08 miljoonaa euroa. Kestosta ja aikataulusta ei ilmoituksessa ole tietoa."
 },
 "61112": {
 "ala": "IT ja ohjelmistot",
@@ -10259,15 +10574,6 @@
 "pienyritys": "sopii",
 "selko": "Sansia Oy hankkii ammattikeittiöihin astioita, ruokailuvälineitä, kertakäyttöastioita, pakkaustarvikkeita ja leipomotarvikkeita osakkaidensa tarpeisiin. Hankinta toteutetaan dynaamisen hankintajärjestelmän kautta, jolloin tuotteet ja ehdot määritellään erikseen jokaisessa tarjouspyynnössä. Aikataulua tai kestoa ei ilmoituksessa kerrota."
 },
-"62116": {
-"ala": "Kiinteistöhuolto ja siivous",
-"kunta": "Huittinen",
-"maakunta": "Satakunta",
-"otsikko": "Kiinteistönhoitopalvelut Huittinen, Sataedu, 2 v + 2 v optio",
-"perustelu": "Kiinteistönhoito on sopivaa pienelle paikalliselle yritykselle Huittisissa, mutta vaatimuksina on oma kalusto ja alan koulutus tai esimieskokemus, ja sopimus on kooltaan mahdollisesti suuri.",
-"pienyritys": "ehka",
-"selko": "Satakunnan koulutuskuntayhtymä (Sataedu) etsii kiinteistönhoitopalveluntoimittajaa uudelle Huittisten toimipaikalleen, joka valmistuu alkuvuodesta 2027. Sopimus on 2 vuotta, ja siihen on mahdollisuus 2 vuoden jatkoon. Palvelu alkaa rakennuksen luovutuksesta, arviolta maalis-huhtikuussa 2027, ja tarjouspyynnön mukaan toimittajan tulee osallistua käyttöönottoon ja perehdytyksiin. Tarjous on jätettävä Cloudia-palveluun viimeistään 20.12.2026 klo 12.00, ja kohteeseen tutustuminen järjestetään joulukuussa 2026 (ilmoittautuminen 30.11. mennessä)."
-},
 "62117": {
 "ala": "Rakentaminen ja korjaus",
 "kunta": "Suonenjoki",
@@ -10322,15 +10628,6 @@
 "pienyritys": "ehka",
 "selko": "Monetra Oulu Oy hankkii talous- ja pakkaustarvikkeita asiakkailleen. Hankinta on jaettu kahteen osaan: talous- ja pakkaustarvikkeet sekä syvävetopakkauskoneen pussipakkauskalvot. Sopimus alkaisi 1.8.2027 ja päättyisi 31.7.2029, ja siinä on mahdollisuus kahteen yhden vuoden jatkokauteen."
 },
-"62249": {
-"ala": "Rakentaminen ja korjaus",
-"kunta": "Vantaa",
-"maakunta": "Uusimaa",
-"otsikko": "Vantaan kaupungin kosteus- ja sisäilmatutkimukset ja koordinaattoripalvelut",
-"perustelu": "Osa-alue 2 (perustutkimukset) on yksinkertaisempi ja voi sopia pienelle paikalliselle toimijalle, mutta puitejärjestelyt ja vaativat tutkimukset vaativat usein suurempaa asiantuntijaorganisaatiota.",
-"pienyritys": "ehka",
-"selko": "Vantaan kaupunki hankkii kosteus- ja sisäilmateknisiä kuntotutkimuksia sekä kosteuden- ja puhtaudenhallintakoordinaattorin palveluita palvelukiinteistöihinsä. Hankinta on jaettu kolmeen osa-alueeseen, ja tarjouksen voi jättää yhteen tai useampaan. Arvioitu arvo on 2,5 miljoonaa euroa."
-},
 "62251": {
 "ala": "Konsultointi ja asiantuntijat",
 "kunta": "",
@@ -10357,24 +10654,6 @@
 "perustelu": "Kyseessä on yksittäisen kohteen käyttöoikeussopimus, jossa vuokra on liikevaihdosta laskettu, joten paikallinen pienyritys voi realistisesti tarjota.",
 "pienyritys": "sopii",
 "selko": "Vaasan kaupunki hakee palveluntuottajaa Kuntsin modernin taiteen museon anniskeluterassin ja keittiötilan käyttöön viideksi vuodeksi. Toiminta on pääosin terassianniskelua, johon voi lisätä pienimuotoista ruoka- ja tarjoilutoimintaa. Sopimus alkaisi tavoitteena 1.4.2027, ja tilat voi nähdä 3. tai 4.12.2026 klo 14–16."
-},
-"62312": {
-"ala": "Sosiaali- ja terveyspalvelut",
-"kunta": "",
-"maakunta": "Pirkanmaa",
-"otsikko": "Non-invasiivinen jatkuva ydinlämpötilan mittausvälineistö, Sisä-Suomi",
-"perustelu": "Tuotetoimitus on laajalle alueelle ja arvo on 820 000 euroa viidelle vuodelle, mikä voi olla pienelle toimijalle haastavaa, mutta pieni toimittaja voi tarjota jälleenmyyjänä tai yhteistyössä.",
-"pienyritys": "ehka",
-"selko": "Tuomi Logistiikka Oy hankkii non-invasiivisia laitteita, joilla mitataan jatkuvasti ihmisen ydinlämpötilaa. Hankinta on Sisä-Suomen hyvinvointialueille ja muille yhteistyötahoille. Sopimus on kaksi vuotta, ja se voidaan jatkaa toistaiseksi; alkaa arviolta vuoden 2027 alussa."
-},
-"62317": {
-"ala": "Muut",
-"kunta": "",
-"maakunta": "",
-"otsikko": "",
-"perustelu": "Ilmoituksessa ei ole otsikkoa eikä kuvausta, joten sopivuutta ei voi arvioida luotettavasti.",
-"pienyritys": "ehka",
-"selko": ""
 },
 "62335": {
 "ala": "Kuljetus ja logistiikka",
@@ -10420,15 +10699,6 @@
 "perustelu": "Ympärivuorokautinen palveluasuminen vaatii laajaa henkilöstöä, tiloja ja hoivaosaamista, mikä on yleensä suurten toimijoiden ulottuvilla, vaikka yksittäisiä osia voisi tarjota pienempikin toimija.",
 "pienyritys": "iso",
 "selko": "Satakunnan hyvinvointialue hankkii ikääntyneille ympärivuorokautista palveluasumista. Hankinta on jaettu osiin, joissa on kiintiöpaikkoja Porissa ja Raumalla, tavallista hinnoittelua sekä lyhytaikaista palveluasumista. Tarjoukset tulee jättää 5.2.2026 klo 12:00 mennessä, ja palvelut alkavat 1.4.2026."
-},
-"62375": {
-"ala": "Ajoneuvot ja koneet",
-"kunta": "",
-"maakunta": "Pirkanmaa",
-"otsikko": "PE315 maakaasuputkimateriaali, noin 15 km Pirkanmaalle",
-"perustelu": "Hankinta on suuri, 1 miljoonan euron arvoinen putkitoimitus, joka vaatii teollisen valmistajan tai jakelijan kykyä toimittaa 15 km putkea erissä.",
-"pienyritys": "iso",
-"selko": "Gasgrid Finland Oy hankkii noin 15 kilometriä PE315-muovista maakaasuputkea Pirkanmaan alueelle rakennettavaan maakaasun jakeluputken urakkaan. Hankintaan kuuluu optiona putkikulmat ja sähköhitsausmuhvit, ja toimitukset tehdään erissä. Tarkka toimitusaikataulu määritellään tarjouspyynnössä."
 },
 "62379": {
 "ala": "Muut",
@@ -10637,15 +10907,6 @@
 "pienyritys": "iso",
 "selko": "Suonenjoen kaupunki hakee urakoitsijaa rakentamaan yksikerroksisen päiväkodin osoitteeseen Opintie 1, Suonenjoki. Kyse on KVR-urakasta, eli suunnittelu- ja rakennustyö yhdessä urakassa tarjouspyyntöasiakirjojen mukaan. Ilmoituksessa ei kerrota aikataulua eikä arvioitua arvoa."
 },
-"62568": {
-"ala": "Muut",
-"kunta": "",
-"maakunta": "Etelä-Pohjanmaa",
-"otsikko": "Opasteiden ja teippausten toimitus Etelä-Pohjanmaan hyvinvointialueelle",
-"perustelu": "Pienelle paikalliselle opastetoimittajalle voi sopia yksittäiset opaste- ja teippaustyöt, mutta laajemmat kokonaisuudet saattavat vaatia suurempaa toimijaa.",
-"pienyritys": "ehka",
-"selko": "Hyvinvointialue hankkii opasteiden suunnittelun, valmistuksen ja asennuksen. Työ koskee pääosin olemassa olevien opasteiden uusimista ja päivittämistä sekä uudisrakennus- ja saneerauskohteita. Isommista kokonaisuuksista pyydetään erikseen tarjous, ja tilaaja voi kilpailuttaa laajat kokonaisuudet erikseen. Aikataulua ja kestoa ei ilmoitettu."
-},
 "62571": {
 "ala": "Rakentaminen ja korjaus",
 "kunta": "Kirkkonummi",
@@ -10726,24 +10987,6 @@
 "perustelu": "Yhteishankinta koko vastaanottokeskusverkostolle noin miljoonan euron arvosta vaatii todennäköisesti suuren toimittajan, vaikka osa tuotteista voisi olla pienemmillekin tarjoajille sopivaa.",
 "pienyritys": "iso",
 "selko": "Maahanmuuttovirasto hankkii vastaanottokeskusten asiakkaille käyttö- ja kulutustarvikkeita, kuten tekstiilejä, siivousvälineitä, pesuaineita, keittiövälineitä, hygieniavalmisteita ja vaatteita. Hankinnan arvioitu arvo on noin miljoona euroa. Tarkemmat tuotteet ja määrät ovat tarjouspyynnön liitteenä olevassa hintalomakkeessa, eikä aikataulua tai kestoa ilmoituksessa mainita."
-},
-"62614": {
-"ala": "IT ja ohjelmistot",
-"kunta": "Jyväskylä",
-"maakunta": "Keski-Suomi",
-"otsikko": "Perustietotekniikkapalveluiden hankinta, Jyväskylä",
-"perustelu": "Yhdelle toimittajalle kaikki kahdeksan laajaa palvelukokonaisuutta vaativa hankinta edellyttää yleensä suuren IT-palveluyrityksen kapasiteettia ja referenssejä.",
-"pienyritys": "iso",
-"selko": "Jyväskylän kaupunki kilpailuttaa laajan kokonaisuuden tietotekniikkapalveluita, kuten käyttäjätukea, työasemien hallintaa, palvelinten ja pilvipalveluiden hallintaa, tietoturvapalveluita ja asiantuntijatyötä. Palvelut hankitaan yhdeltä toimittajalta, ja lopullinen sisältö tarkentuu neuvotteluissa. Kyseessä on osallistumispyyntö kilpailulliseen neuvottelumenettelyyn, eikä arvioitua arvoa ole ilmoitettu."
-},
-"62619": {
-"ala": "Ajoneuvot ja koneet",
-"kunta": "",
-"maakunta": "",
-"otsikko": "Automaattinen tekstiilien lajittelujärjestelmä, Provina Tekstiilipalvelut (Textilservice Oy)",
-"perustelu": "Vaatii laajan koneellisen järjestelmän suunnittelun, toimituksen ja integraation olemassa oleviin tietojärjestelmiin, mikä on tyypillisesti suuren toimittajan työ.",
-"pienyritys": "iso",
-"selko": "Provina Tekstiilipalvelut – Textilservice Oy hakee toimittajaa pestävien tekstiilien automaattiselle lajittelujärjestelmälle. Työ sisältää suunnittelun, valmistuksen, toimituksen, asennuksen, koulutuksen ja liittämisen nykyiseen Futurail-lajittelu- ja radastojärjestelmään. Kohteeseen on tutustuttava ennen tarjouksen jättämistä, ja kohdekäynnistä sovitaan tuotantopäällikkö Tero Känsäkosken kanssa."
 },
 "6262": {
 "ala": "Sosiaali- ja terveyspalvelut",
@@ -11078,15 +11321,6 @@
 "pienyritys": "ehka",
 "selko": "Valkeakosken kaupunki hankkii tuoreita leipätuotteita päiväkotien ja koulujen ruokailuun. Sopimus tehdään yhdelle toimittajalle ajaksi 1.4.2027–31.3.2029, ja sitä voi jatkaa kahdella optiovuodella (2 x 12 kk). Leivät on leivottava 12 tunnin sisällä toimituksesta eikä niitä saa toimittaa pakastettuina."
 },
-"62868": {
-"ala": "Rakentaminen ja korjaus",
-"kunta": "Espoo",
-"maakunta": "Uusimaa",
-"otsikko": "Hissien uusiminen 11 kiinteistöön Espoossa vuonna 2027",
-"perustelu": "Kiinteistökohtainen jako voi auttaa pienempiä hissiurakoitsijoita, mutta hissiurakat vaativat yleensä erikoisosaamista ja sertifiointia, joten työ voi olla suurelle toimijalle sopivampi.",
-"pienyritys": "ehka",
-"selko": "Espoon Asunnot Oy hakee urakoitsijaa uusimaan tai peruskorjaamaan 11 kiinteistön hissit Espoossa vuonna 2027. Urakka kilpailutetaan kiinteistökohtaisesti, ja halvin kokonaishinta voittaa."
-},
 "62892": {
 "ala": "Rakentaminen ja korjaus",
 "kunta": "",
@@ -11321,15 +11555,6 @@
 "pienyritys": "iso",
 "selko": "Väylävirasto hakee urakoitsijaa valtatien 22 liittymäjärjestelyihin Pyhänselän suurteollisuusalueen kohdalla Muhoksella. Urakka sisältää sillan, tiejärjestelyt sekä varusteet ja laitteet, ja osa työstä hinnoitellaan yksikköhintaisena. Aikataulua tai arvoa ilmoituksessa ei ole kerrottu."
 },
-"63040": {
-"ala": "Kalusteet ja tarvikkeet",
-"kunta": "",
-"maakunta": "Uusimaa",
-"otsikko": "Suun terveydenhuollon kaapistot ja röntgenlaitteet, Vantaa ja Kerava",
-"perustelu": "Kaapistot voi tarjota pienempi kalustevalmistaja, mutta röntgenlaitteet ja neljän vuoden puitejärjestely vaativat todennäköisesti suuremman toimijan tai yhteistarjouksen.",
-"pienyritys": "ehka",
-"selko": "Vantaan ja Keravan hyvinvointialue hankkii suun terveydenhuollon kaapistoja hammashoitohuoneisiin sekä suun terveydenhuollon röntgenlaitteita. Hankinta jaetaan kahteen osaan, ja tarjouksen voi jättää toiseen tai molempiin. Sopimuskausi on neljä vuotta, eikä ostovelvoitetta ole."
-},
 "63043": {
 "ala": "Sosiaali- ja terveyspalvelut",
 "kunta": "",
@@ -11383,15 +11608,6 @@
 "perustelu": "Tarvikehankinta voi sopia pienelle toimittajalle, mutta ilmoituksen tiedot ovat niin puutteelliset, ettei sopivuutta voi arvioida varmasti.",
 "pienyritys": "ehka",
 "selko": "Hankinnassa ostetaan tarvikkeita. Ilmoituksessa ei ole tarkempaa kuvausta, hankintayksikköä, arvoa tai aikataulua."
-},
-"63114": {
-"ala": "Muut",
-"kunta": "",
-"maakunta": "Lappi",
-"otsikko": "Tarvikehankinta, Lappi (FI1C7)",
-"perustelu": "Ilmoituksessa ei ole tietoa tarvikkeiden tyypistä tai hankinnan laajuudesta, joten sopivuutta ei voi arvioida luotettavasti.",
-"pienyritys": "ehka",
-"selko": "Kyseessä on tavarahankinta, jossa ostetaan tarvikkeita. Ilmoituksessa ei ole tarkempaa kuvausta tavaroista. Arvo ja aikataulu eivät ole tiedossa."
 },
 "63143": {
 "ala": "Kuljetus ja logistiikka",
@@ -11681,15 +11897,6 @@
 "pienyritys": "iso",
 "selko": "Opetus- ja kulttuuriministeriö hakee yhtä toimittajaa arvioimaan suomalaisen liikuntatutkimuksen nykytilaa, toimijoita, vahvuuksia ja kehittämiskohteita sekä vertaamaan tilannetta verrokkimaihin. Arviointi tuottaa myös suosituksia tutkimuksen kehittämiseksi. Sopimus on tarkoitus allekirjoittaa noin 3.2.2027 ja työ valmistuu 30.9.2027 mennessä."
 },
-"63313": {
-"ala": "Kalusteet ja tarvikkeet",
-"kunta": "",
-"maakunta": "",
-"otsikko": "Laboratoriotason kylmälaitteet näytteille, verituotteille ja reagensseille",
-"perustelu": "Hankinta on jaettu kuuteen osaan ja laitteet toimitetaan Fimlabin tuotantolaboratorioihin useisiin kaupunkeihin, mutta laitteiden valmistus ja kansainväliset laitemallit vaativat yleensä suuren toimijan kykyjä.",
-"pienyritys": "iso",
-"selko": "Fimlab Laboratoriot Oy hankkii laboratoriotason kylmälaitteita (jääkaappeja, pakastimia, syväjääpakastimia, verijääkaappeja ja plasmapakastimia) näytteiden, verituotteiden ja reagenssien säilytykseen. Hankintaan kuuluvat toimitus, asennus ja käyttöönotto. Sopimuskausi on kaksi vuotta optiokausineen, ja huolto sovitaan erikseen neljän vuoden sopimuksella."
-},
 "63318": {
 "ala": "Rakentaminen ja korjaus",
 "kunta": "Mäntyharju",
@@ -11762,6 +11969,15 @@
 "pienyritys": "ehka",
 "selko": "Helsingin joukkoliikennehankkija Kaupunkiliikenne Oy hakee toimittajia sähkökaapeleille ja niiden asennustarvikkeille. Hankinta on jaettu neljään osaan: kaapelit ja tarvikkeet Mäkelänkatuun sekä kaapelit ja tarvikkeet Kampin metroaseman sähkönsyöttöasemalle. Tarjouksen voi jättää myös yhteen osaan. Kestoa tai aikataulua ei ilmoitettu."
 },
+"63348": {
+"ala": "IT ja ohjelmistot",
+"kunta": "",
+"maakunta": "",
+"otsikko": "Jäsenrekisterijärjestelmä pilvipalveluna ja ylläpito, Lakimiesten ja Lääkärien työttömyyskassa",
+"perustelu": "Kyseessä on koko organisaation jäsenrekisterin pilvijärjestelmä, integraatioineen ja ylläpitoineen, mikä vaatii yleensä suuren ohjelmistotoimittajan.",
+"pienyritys": "iso",
+"selko": "Työttömyyskassa hankkii jäsenrekisterijärjestelmän pilvipalveluna sekä siihen käyttöönoton, tietojen siirron nykyisestä järjestelmästä, ylläpidon ja käyttäjätuen. Mukana on myös sähköisiä jäsenlomakkeita, avoin rajapinta muihin järjestelmiin ja tilauksesta tehtävät muutos- ja asiantuntijatyöt. Kestosta ja aikataulusta ei ilmoituksessa ole tietoa."
+},
 "63351": {
 "ala": "Kalusteet ja tarvikkeet",
 "kunta": "",
@@ -11770,15 +11986,6 @@
 "perustelu": "Osa-alueet ovat jaettu pieniin erilliskohteisiin, mutta tuotteet vaativat tarkat vähimmäisvaatimukset ja koko alueen kattavan toimituksen, mikä voi olla haastavaa pienelle toimijalle.",
 "pienyritys": "ehka",
 "selko": "Tuomi Logistiikka Oy kilpailuttaa näkövammaisille tarkoitettuja näön apuvälineitä, kuten suurennuslaseja, led-valovarsia, lukulaitteita ja pistenäyttöjä, Etelä-Pohjanmaan, Kanta-Hämeen ja Pirkanmaan hyvinvointialueille. Sopimus on voimassa yhden vuoden, ja se alkaa arviolta maaliskuussa 2027, jonka jälkeen sitä voidaan jatkaa toistaiseksi. Hankinta on jaettu 12 osa-alueeseen, ja arvonlisäveroton vuosiarvo on noin 90 000 euroa."
-},
-"63353": {
-"ala": "Ruoka ja ateriapalvelut",
-"kunta": "Parainen",
-"maakunta": "Varsinais-Suomi",
-"otsikko": "Nauvon vierasvenesataman käyttöoikeus 2027–2036 (Paraisten kaupunki)",
-"perustelu": "Kyseessä on paikallinen palvelu kunnan alueella, mutta pitkä käyttöoikeussopimus ja satamarakennusten ylläpito vaativat todennäköisesti taloudellisesti vahvemman toimijan.",
-"pienyritys": "ehka",
-"selko": "Paraisten kaupunki etsii yritystä hoitamaan Nauvon vierasvenesataman toimintaa ja pyörittämään sen ravintola- ja kahvilapalveluja. Sopimus alkaa vuonna 2027 ja jatkuu vuoteen 2036, ja siihen on mahdollisuus lisäksi viiden vuoden optioon vuoteen 2041. Yritys saa käyttöoikeuden satamaan rakennuksineen ja varusteineen käyttömaksua vastaan."
 },
 "63354": {
 "ala": "Kiinteistöhuolto ja siivous",
@@ -11924,15 +12131,6 @@
 "pienyritys": "iso",
 "selko": "Kontiolahden kunta hankkii siirtotilojen rakentamisen Kontiolahden koulun yhteyteen. Kyseessä on rakennustyö, jonka arvioitu arvo on noin 1,85 miljoonaa euroa. Tarkka aikataulu ja työn laajuus selviävät tarjouspyyntöaineistosta."
 },
-"63412": {
-"ala": "Kalusteet ja tarvikkeet",
-"kunta": "",
-"maakunta": "Varsinais-Suomi",
-"otsikko": "Astianpesukoneiden hankinta, Varsinais-Suomen hyvinvointialue",
-"perustelu": "Astianpesukoneet ovat tavaratoimitus, joka voi sopia pienelle toimittajalle, jos se on jaettu osiin, mutta laitteiden tekninen laajuus ja toimitusmäärä selviävät vasta tarjouspyynnöstä.",
-"pienyritys": "ehka",
-"selko": "Varsinais-Suomen hyvinvointialue hankkii astianpesukoneita tarjouspyynnön ja sen liitteiden mukaan. Ilmoituksessa on yksi kohde, A01 Astianpesukone +85°C. Arvioitua arvoa, aikataulua tai toimitusaikaa ei ilmoitettu."
-},
 "63413": {
 "ala": "Konsultointi ja asiantuntijat",
 "kunta": "Tampere",
@@ -12022,15 +12220,6 @@
 "perustelu": "Tuotteet ovat tavanomaisia siivous- ja tarvikeaineita, mutta hankinta on yksi sopimus yhdelle toimittajalle eikä sitä ole jaettu osiin, joten pienen yrityksen on vaikea kilpailla yksin.",
 "pienyritys": "ehka",
 "selko": "Etelä-Savon Koulutus Oy (Esedu) hankkii ammattikäyttöön pesu- ja puhdistusaineita, siivousvälineitä, jätesäkkejä, WC- ja käsihygieniatuotteita sekä keittiön aineita. Tuotteet toimitetaan neljään Esedun toimipisteeseen, ja sopimus on voimassa 1.1.2027–31.12.2030. Hankinta tehdään yhden toimittajan kanssa, ja sen lisäksi tilaaja hankkii kemikaalien hallintajärjestelmän käyttöturvallisuustiedotteineen."
-},
-"63467": {
-"ala": "Kalusteet ja tarvikkeet",
-"kunta": "Vantaa",
-"maakunta": "Uusimaa",
-"otsikko": "Lukitusalan tuotteet ja palvelut, Vantaa",
-"perustelu": "Yhden toimittajan sopimus koko kaupungin kiinteistöille on laaja, mutta lukitusalan erikoisosaaminen ja hallinnoitava kokonaisuus voivat vaatia suuremman toimijan.",
-"pienyritys": "ehka",
-"selko": "Vantaan kaupunki hankkii kiinteistöihinsä mekaanisia ja elektronisia lukitustuotteita sekä sarjoitus-, lukitus-, korjaus- ja huoltopalveluja. Kohteina ovat koulut, päiväkodit, urheilutilat, virastot, varikot, monitoimitalot ja asunnot. Sopimus valitaan yhdelle toimittajalle, ja se on voimassa kaksi vuotta, ja sitä voi jatkaa kahdella yhden vuoden optiolla."
 },
 "63470": {
 "ala": "Kalusteet ja tarvikkeet",
@@ -12346,15 +12535,6 @@
 "perustelu": "Suuri kokonaisarvo ja laaja, kohdekohtainen ympärivuotinen palvelukokonaisuus vaativat todennäköisesti suuremman toimijan tai konsortion, vaikka osa kohteista voisi olla pienemmille avattavissa.",
 "pienyritys": "iso",
 "selko": "Heinolan kaupunki hankkii liikuntapaikkojen operatiivista hoito-, ylläpito- ja käyttövalmiuspalvelua tarjouspyynnössä määritellyille kohteille. Palvelu sisältää ympärivuotisia ja kausiluonteisia tehtäviä sekä raportoinnin ja poikkeamien käsittelyn. Hankinnan arvioitu arvo on noin 4,65 miljoonaa euroa. Työntekijät voivat siirtyä valitun toimittajan palvelukseen liikkeenluovutuksena."
-},
-"63619": {
-"ala": "Kalusteet ja tarvikkeet",
-"kunta": "",
-"maakunta": "",
-"otsikko": "Toimisto-, koulu-, askartelu- ja kuvataidetarvikkeet, koko Suomi",
-"perustelu": "Osiin jaettu puitesopimus, jossa on useita toimittajia, mutta kokonaisarvo ja laajuus (koko Suomi, koulut ja päiväkodit) vaativat todennäköisesti suuremman toimittajan kykyjä, joten pienelle yritykselle sopivuus riippuu siitä, kuinka pieniä osakokonaisuuksia voi tarjota.",
-"pienyritys": "ehka",
-"selko": "Numera Palvelut Oy hankkii toimisto-, koulu-, askartelu- ja kuvataidetarvikkeita neljässä osassa. Jokaiseen osaan valitaan enintään kolme toimittajaa puitesopimuksella, ja sopimuskausi on neljä vuotta alkaen helmikuussa 2027. Arvioitu arvo on noin 9,1 miljoonaa euroa."
 },
 "63627": {
 "ala": "IT ja ohjelmistot",
