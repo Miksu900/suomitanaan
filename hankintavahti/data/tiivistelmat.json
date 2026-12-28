@@ -12041,15 +12041,6 @@
 "pienyritys": "sopii",
 "selko": "Pohjois-Karjalan hankintatoimi etsii urakoitsijaa, joka uusii kiinteistön käyttövesiputkiston ja ulkokanaalit osoitteessa Rantalantie 11, Kitee. Kohteessa on kaksi taloa, ja tarjouspyyntöön voi tarjota joko vain talon 1 saneerausta tai talojen 1 ja 2 yhteistä saneerausta. Tarjous tehdään suomeksi ja on sitova, ja paikan päällä järjestetään kaksi näyttötilaisuutta, joista yhteen tarjoajan on osallistuttava (1.12.2026 klo 12 ja 9.12.2026 klo 14)."
 },
-"63112": {
-"ala": "Kalusteet ja tarvikkeet",
-"kunta": "",
-"maakunta": "Lappi",
-"otsikko": "Tarvikkeiden hankinta, Lappi",
-"perustelu": "Tarvikehankinta voi sopia pienelle toimittajalle, mutta ilmoituksen tiedot ovat niin puutteelliset, ettei sopivuutta voi arvioida varmasti.",
-"pienyritys": "ehka",
-"selko": "Hankinnassa ostetaan tarvikkeita. Ilmoituksessa ei ole tarkempaa kuvausta, hankintayksikköä, arvoa tai aikataulua."
-},
 "63143": {
 "ala": "Kuljetus ja logistiikka",
 "kunta": "Helsinki",
@@ -12481,15 +12472,6 @@
 "perustelu": "Kyseessä on laaja lääkinnällisten tarvikkeiden hankinta hyvinvointialueelle, jonka erikoistuneet valmistajat ja jakelijat todennäköisesti hallitsevat, joten pienen yrityksen on vaikea kilpailla kokonaisuudessa ilman alihankintaa.",
 "pienyritys": "iso",
 "selko": "Varsinais-Suomen hyvinvointialue hankkii kirurgisia tarvikkeita: ihokarvaleikkureita, kirurgisia saksia, atuloita ja laparoskooppisia järjestelmiä kannella. Hankinta kattaa koko sopimuskauden, ja tarkat tuotteet ja määrät löytyvät tarjouspyynnöstä ja sen liitteistä. Arvioitua arvoa ei ole ilmoitettu."
-},
-"63410": {
-"ala": "Rakentaminen ja korjaus",
-"kunta": "Kontiolahti",
-"maakunta": "Pohjois-Karjala",
-"otsikko": "Kontiolahden koulun siirtotilat, rakennustyöt Kontiolahdella",
-"perustelu": "Noin 1,85 miljoonan euron rakennushanke koulun yhteydessä vaatii todennäköisesti suuremman rakennusliikkeen, vaikka pieni yritys voisi toimia alihankkijana.",
-"pienyritys": "iso",
-"selko": "Kontiolahden kunta hankkii siirtotilojen rakentamisen Kontiolahden koulun yhteyteen. Kyseessä on rakennustyö, jonka arvioitu arvo on noin 1,85 miljoonaa euroa. Tarkka aikataulu ja työn laajuus selviävät tarjouspyyntöaineistosta."
 },
 "63413": {
 "ala": "Konsultointi ja asiantuntijat",
