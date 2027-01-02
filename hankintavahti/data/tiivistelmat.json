@@ -359,15 +359,6 @@
 "pienyritys": "iso",
 "selko": "Väylävirasto perustaa koko Suomen kattavan dynaamisen hankintajärjestelmän rautatiesiltojen, -rumpujen, vesirakenteiden ja tunnelien tarkastuksille, jolloin osallistumishakemuksen voi jättää ilmoituksen mukaisesti. Järjestelmä on voimassa vuosina 2023–2030, ja hyväksytyt tarjoajat kilpailuttavat tarkastuksia erillistoimeksiantoina, joiden arvo on noin 100 000–300 000 euroa vuodessa per osa."
 },
-"121668": {
-"ala": "Kalusteet ja tarvikkeet",
-"kunta": "",
-"maakunta": "Uusimaa",
-"otsikko": "HUS: laboratorion muovitarvikkeiden dynaaminen hankintajärjestelmä",
-"perustelu": "Tuotteet jaetaan useisiin erillisiin kilpailutuksiin, ja järjestelmään voi hakea koko voimassaoloajan, joten pienet toimittajat voivat tarjota tiettyjä tuoteryhmiä.",
-"pienyritys": "sopii",
-"selko": "HUS-yhtymä perustaa dynaamisen hankintajärjestelmän laboratorion muovitarvikkeille, kuten maljoille, putkille, pipeteille ja koeputkitelineille. Järjestelmä on voimassa 28.2.2027 asti, ja varsinaiset hankinnat kilpaillaan erikseen. Arvioitu kokonaisarvo on enintään 2,5 miljoonaa euroa."
-},
 "121894": {
 "ala": "Kalusteet ja tarvikkeet",
 "kunta": "",
@@ -2860,15 +2851,6 @@
 "perustelu": "Tarjoaja voi tarjota vain osan tuotteista, mikä helpottaa pienen kalustetoimittajan osallistumista, mutta kokonaisuus on laaja ja vaatii kalustehankintoihin tottunutta toimittajaa.",
 "pienyritys": "ehka",
 "selko": "Museovirasto hankkii Kansallismuseon asiakastiloihin irtokalusteita, kuten tuoleja, nojatuoleja, sohvan, pöytiä ja jakkaroita, sekä niiden pakkauksen ja kuljetuksen Mannerheimintie 34:een. Toimitus tapahtuu enintään 8 viikon kuluessa tilauksesta ja viimeistään 15.3.2027, ja tuotteille tulee vähintään 1 vuoden takuu ja suomenkieliset ohjeet."
-},
-"200629": {
-"ala": "IT ja ohjelmistot",
-"kunta": "",
-"maakunta": "",
-"otsikko": "Taloussuunnitteluratkaisu SaaS-palveluna (Provincia Oy)",
-"perustelu": "Arvo on 900 000 euroa ja kyse on laajasta SaaS-kokonaisuudesta käyttöönottoineen, ylläpitoineen ja integraatioineen, mikä vaatii yleensä suuremman ohjelmistotoimijan.",
-"pienyritys": "iso",
-"selko": "Provincia Oy hankkii pilvipohjaisen (SaaS) taloussuunnitteluohjelmiston omistaja-asiakkailleen. Hankintaan kuuluvat ohjelmiston käyttöönotto, tuki, ylläpito ja kehitys sekä integraatiot ja käyttäjäkoulutus. Aikataulua tai kestoa ei ilmoituksessa kerrota tarkemmin."
 },
 "200632": {
 "ala": "Kalusteet ja tarvikkeet",
@@ -8296,15 +8278,6 @@
 "perustelu": "Järjestelmään voi hakea mukaan, ja yksittäiset kilpailutukset voivat olla pieniä, mutta arvioitu kokonaisarvo on suuri ja tuotealue määrittyy vasta myöhemmin.",
 "pienyritys": "ehka",
 "selko": "HUS-yhtymä perustaa dynaamisen hankintajärjestelmän ICT-laitteiden ja -tarvikkeiden hankintaan. Järjestelmä on voimassa 31.12.2035 asti, ja siihen voi hakea koko ajan. Varsinaiset hankinnat tehdään myöhemmin erillisillä kilpailutuksilla, joita arvioidaan tulevan 15–30."
-},
-"26185": {
-"ala": "Kalusteet ja tarvikkeet",
-"kunta": "",
-"maakunta": "Uusimaa",
-"otsikko": "Anestesia- ja tehohoidon tarvikkeet DPS-järjestelmään (HUS)",
-"perustelu": "Dynaaminen hankintajärjestelmä on avoin ja hakemus voidaan jättää koko ajan, mutta tarvikkeiden laajuus ja tehohoidon tuotevaatimukset voivat rajata pienten toimijoiden mahdollisuuksia.",
-"pienyritys": "ehka",
-"selko": "HUS hakee toimittajia anestesia- ja tehohoidon tarvikkeille, kuten nestehoidon, lääkehoidon ja hengityksenhallinnan tuotteille, sekä tarvittaessa koulutukseen ja varastointiin liittyville lisäpalveluille. Hankintajärjestelmään voi hakea koko sen voimassaoloajan, ja varsinaiset tilaukset kilpaillaan erikseen järjestelmän sisällä."
 },
 "26192": {
 "ala": "Sosiaali- ja terveyspalvelut",
